@@ -1,43 +1,43 @@
-# Architecture : vue d'ensemble
+# Architecture: overview
 
-Comment le jeu décrit dans [game-design.md](../game-design.md) est découpé en systèmes, et comment ces systèmes se parlent. Ce document est une **cible** : rien n'est encore codé. Il évolue avec le code, dans les mêmes PR.
+How the game described in [game-design.md](../game-design.md) is split into systems, and how those systems talk to each other. This document is a **target**: nothing is coded yet. It evolves with the code, in the same PRs.
 
-Légende : **[Décidé]**, **[Piste]**, **[Ouvert]**, comme dans le document de conception.
+Legend: **[Decided]**, **[Lead]**, **[Open]**, as in the design document.
 
-## Principes
+## Principles
 
-1. **[Décidé]** Un seul module de jeu C++ (`Silicate`), découpé en dossiers par système. On ne crée de module séparé que si un besoin réel apparaît (temps de compilation, plugin réutilisable).
-2. **[Décidé]** Logique en C++, contenu et réglages en Blueprint et en données. Voir [ADR 0002](../decisions/0002-cpp-et-blueprint.md).
-3. **[Décidé]** Séparer **modèle** (règles pures, testables sans éditeur) et **représentation** (acteurs, composants, widgets). C'est ce qui permet à un agent de développer et vérifier une règle sans ouvrir Unreal.
-4. **[Décidé]** Données de réglage en texte (`Data/`), importées en DataTables.
-5. **[Décidé]** Les systèmes se parlent par événements (délégués) et par sous-systèmes. Pas de dépendances croisées directes entre acteurs de systèmes différents.
-6. **[Décidé]** Identifiants partagés en Gameplay Tags (urgence, terrain, ressources, types de pannes).
-7. **[Piste]** Le temps de jeu est simulé par une horloge unique : tout ce qui dépend du temps (jour/nuit, météo, délais de mission, livraisons) la lit au lieu de compter de son côté.
+1. **[Decided]** A single C++ game module (`Silicate`), split into folders by system. A separate module is created only when a real need appears (compile times, reusable plugin).
+2. **[Decided]** Logic in C++, content and tuning in Blueprint and data. See [ADR 0002](../decisions/0002-cpp-and-blueprint.md).
+3. **[Decided]** Separate the **model** (pure rules, testable without the editor) from the **representation** (actors, components, widgets). This is what lets an agent develop and verify a rule without opening Unreal.
+4. **[Decided]** Tuning data in text (`Data/`), imported into DataTables.
+5. **[Decided]** Systems talk through events (delegates) and subsystems. No direct cross-dependencies between actors of different systems.
+6. **[Decided]** Shared identifiers as Gameplay Tags (urgency, terrain, resources, fault types).
+7. **[Lead]** Game time is simulated by a single clock: everything that depends on time (day/night, weather, mission deadlines, deliveries) reads it instead of counting on its own.
 
-## Les systèmes
+## The systems
 
-| Système | Fiche | Rôle | Sections du GDD |
+| System | Sheet | Role | GDD sections |
 | --- | --- | --- | --- |
-| Monde | [monde.md](monde.md) | Horloge, jour/nuit, météo, carte des paraboles | §6, §9 |
-| Van | [van.md](van.md) | Conduite, ressources, chargement, améliorations, IA de bord | §5 |
-| Réparation | [reparation.md](reparation.md) | Puzzles électriques, électroniques et mécaniques | §4 |
-| Missions | [missions.md](missions.md) | Radio, planning, urgence, délais, cascades | §7 |
-| Trajets | [trajets.md](trajets.md) | Terrains, itinéraires, estimation du temps de trajet | §6 |
-| Économie | [economie.md](economie.md) | Argent, réputation, bureau, commandes, bureau de poste | §5.3, §7 |
-| Sauvegarde | dans [economie.md](economie.md#sauvegarde) | Persistance de l'état de partie | — |
+| World | [world.md](world.md) | Clock, day/night, weather, dish map | §6, §9 |
+| Van | [van.md](van.md) | Driving, resources, cargo, upgrades, onboard AI | §5 |
+| Repair | [repair.md](repair.md) | Electrical, electronic and mechanical puzzles | §4 |
+| Missions | [missions.md](missions.md) | Radio, schedule, urgency, deadlines, cascades | §7 |
+| Travel | [travel.md](travel.md) | Terrains, routes, trip time estimation | §6 |
+| Economy | [economy.md](economy.md) | Money, reputation, office, orders, post office | §5.3, §7 |
+| Save | in [economy.md](economy.md#save) | Persisting the game state | — |
 
-## Dépendances
+## Dependencies
 
-Une flèche `A → B` veut dire « A utilise B ». Pas de cycle : quand B doit réagir à A, B écoute un événement de A.
+An arrow `A → B` means "A uses B". No cycles: when B must react to A, B listens to an event from A.
 
 ```
                  ┌────────────┐
-                 │   Monde    │  horloge, météo, carte
+                 │   World    │  clock, weather, map
                  └────────────┘
                    ▲   ▲   ▲
         ┌──────────┘   │   └──────────┐
   ┌──────────┐   ┌──────────┐   ┌──────────┐
-  │  Trajets │──▶│   Van    │◀──│Réparation│
+  │  Travel  │──▶│   Van    │◀──│  Repair  │
   └──────────┘   └──────────┘   └──────────┘
         ▲              ▲              ▲
         │        ┌──────────┐         │
@@ -46,26 +46,26 @@ Une flèche `A → B` veut dire « A utilise B ». Pas de cycle : quand B doit r
                        │
                        ▼
                  ┌──────────┐
-                 │ Économie │
+                 │ Economy  │
                  └──────────┘
 ```
 
-- **Missions** est le chef d'orchestre : il demande à **Trajets** une estimation pour calculer un délai, ouvre une **Réparation** à l'arrivée, et rapporte le résultat à **Économie**.
-- **Réparation** consomme des pièces dans le chargement du **Van**.
-- **Trajets** lit la configuration du **Van** (pneus, châssis) et l'état du **Monde** (nuit, tempête).
-- L'**IA du van** n'est une dépendance de personne : elle écoute les événements de tous les systèmes et commente.
+- **Missions** is the conductor: it asks **Travel** for an estimate to compute a deadline, opens a **Repair** on arrival, and reports the result to **Economy**.
+- **Repair** consumes parts from the **Van**'s cargo.
+- **Travel** reads the **Van**'s configuration (tires, chassis) and the **World**'s state (night, storm).
+- The **van AI** is nobody's dependency: it listens to every system's events and comments.
 
-## Où vit chaque chose dans Unreal
+## Where each thing lives in Unreal
 
-| Besoin | Outil Unreal | Exemple |
+| Need | Unreal tool | Example |
 | --- | --- | --- |
-| État global de la partie, qui survit aux cartes | `UGameInstanceSubsystem` | `UEconomySubsystem` |
-| État lié à la carte chargée | `UWorldSubsystem` | `UWorldClockSubsystem`, `UMissionSubsystem` |
-| Comportement attaché à un acteur | `UActorComponent` | `UVanCargoComponent` |
-| Règles pures | struct / classe `F...` | `FCircuitModel`, `FRouteEstimator` |
-| Réglages | DataTable importée de `Data/` | `DT_Parts`, `DT_FaultTypes` |
-| Identifiants | Gameplay Tags | `Terrain.Salt.Soft` |
+| Global game state that survives map changes | `UGameInstanceSubsystem` | `UEconomySubsystem` |
+| State tied to the loaded map | `UWorldSubsystem` | `UWorldClockSubsystem`, `UMissionSubsystem` |
+| Behavior attached to an actor | `UActorComponent` | `UVanCargoComponent` |
+| Pure rules | `F...` struct / class | `FCircuitModel`, `FRouteEstimator` |
+| Tuning | DataTable imported from `Data/` | `DT_Parts`, `DT_FaultTypes` |
+| Identifiers | Gameplay Tags | `Terrain.Salt.Soft` |
 
-## Prototype minimal
+## Minimal prototype
 
-Le premier jalon (question 6 du GDD) valide la boucle complète avec le strict minimum : une parabole, un van conduisible, un trajet avec deux itinéraires, un puzzle électrique, une mission reçue par radio avec un délai. Voir [roadmap.md](../roadmap.md).
+The first milestone (GDD question 6) validates the full loop with the bare minimum: one dish, one drivable van, one trip with two routes, one electrical puzzle, one mission received by radio with a deadline. See [roadmap.md](../roadmap.md).

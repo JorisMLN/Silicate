@@ -1,63 +1,63 @@
-# Système Missions : radio, planning, urgence
+# Missions system: radio, schedule, urgency
 
-Le cœur anti-FedEx : les pannes arrivent par la radio, à tout moment, et le joueur gère un planning. Conception : [game-design.md §7](../game-design.md).
+The anti-FedEx core: faults arrive by radio, at any time, and the player manages a schedule. Design: [game-design.md §7](../game-design.md).
 
-## Responsabilités
+## Responsibilities
 
-- Générer les pannes et les **annoncer par la radio**, à tout moment.
-- Tenir le **planning** : plusieurs missions en cours, l'ordre est choisi par le joueur.
-- Gérer l'**urgence** et le **compte à rebours** de chaque mission.
-- Déclencher les **cascades** : une panne critique peut en provoquer d'autres.
-- Rapporter les résultats (à temps, en retard, prise par un autre) à l'**Économie**.
+- Generate faults and **announce them by radio**, at any time.
+- Keep the **schedule**: several missions in progress, the player chooses the order.
+- Manage each mission's **urgency** and **countdown**.
+- Trigger **cascades**: a critical fault can cause others.
+- Report results (on time, late, taken by someone else) to **Economy**.
 
-## Cycle de vie d'une mission
+## Mission lifecycle
 
 ```
-Announced ──accepter──▶ Accepted ──arrivée sur place──▶ InRepair ──réparée──▶ Completed
-    │                      │                               │
-    │ refuser / ignorer    │ délai dépassé                 │ délai dépassé
-    ▼                      ▼                               ▼
- Declined             (reste Accepted, marquée Late)   (idem, marquée Late)
+Announced ──accept──▶ Accepted ──arrive on site──▶ InRepair ──repaired──▶ Completed
+    │                    │                             │
+    │ decline / ignore   │ deadline passed             │ deadline passed
+    ▼                    ▼                             ▼
+ Declined           (stays Accepted, flagged Late)  (same, flagged Late)
 ```
 
-- **[Décidé]** Arriver en retard n'est jamais un game over : la mission reste faisable, mais elle est marquée en retard et rapporte moins.
-- **[Ouvert]** Ce que devient une mission refusée (prise par un autre technicien, ou premier arrivé premier servi). Les deux pistes du GDD restent possibles : l'état `Declined` est neutre et l'issue est un réglage.
+- **[Decided]** Arriving late is never game over: the mission remains doable, but it is flagged late and pays less.
+- **[Open]** What happens to a declined mission (taken by another technician, or first come first served). Both GDD leads remain possible: the `Declined` state is neutral and the outcome is a setting.
 
-## Classes prévues
+## Planned classes
 
-| Classe | Type | Rôle |
+| Class | Type | Role |
 | --- | --- | --- |
-| `UMissionSubsystem` | `UWorldSubsystem` | Liste des missions, génération, planning, cascades. Événements `OnMissionAnnounced`, `OnMissionStateChanged`, `OnMissionLate` |
-| `FMissionInstance` | struct | Une mission en cours : panne, parabole, urgence, échéance, état. Pur |
-| `FMissionScheduler` | classe pure | Règles : quand générer une panne, calcul du délai, propagation des cascades. Pur, testé |
-| `URadioSubsystem` | `UWorldSubsystem` | File de messages radio, priorité, interruption ; joue la voix et l'affichage |
-| `FRadioMessage` | struct | Émetteur, texte (`FText`), indice éventuel, mission liée |
+| `UMissionSubsystem` | `UWorldSubsystem` | Mission list, generation, schedule, cascades. Events `OnMissionAnnounced`, `OnMissionStateChanged`, `OnMissionLate` |
+| `FMissionInstance` | struct | A mission in progress: fault, dish, urgency, deadline, state. Pure |
+| `FMissionScheduler` | pure class | Rules: when to generate a fault, deadline computation, cascade propagation. Pure, tested |
+| `URadioSubsystem` | `UWorldSubsystem` | Radio message queue, priority, interruption; plays the voice and the display |
+| `FRadioMessage` | struct | Sender, text (`FText`), optional clue, linked mission |
 
-## Le délai
+## The deadline
 
-- **[Décidé]** Le délai est calculé à partir de la position du joueur au moment de l'annonce : `échéance = maintenant + temps de trajet estimé + marge`. Exemple du GDD : 20 minutes de trajet pour 23 accordées.
-- Le temps de trajet vient de `FRouteEstimator` (voir [trajets.md](trajets.md)), avec la configuration actuelle du van et la météo.
-- La marge dépend de l'urgence (`Mission.Urgency.*`) et se règle dans `Data/Missions/Urgency.json`.
+- **[Decided]** The deadline is computed from the player's position at announcement time: `deadline = now + estimated travel time + margin`. GDD example: 20 minutes of travel for 23 allowed.
+- Travel time comes from `FRouteEstimator` (see [travel.md](travel.md)), with the van's current configuration and the weather.
+- The margin depends on urgency (`Mission.Urgency.*`) and is tuned in `Data/Missions/Urgency.json`.
 
-## Les cascades
+## Cascades
 
-- Le graphe de dépendances entre paraboles vient de `USectorRegistry` (voir [monde.md](monde.md)).
-- Quand une mission critique dépasse un seuil de temps, `FMissionScheduler` crée les missions dépendantes avec leur propre timer.
-- **[Ouvert]** Ce qui déclenche concrètement une cascade et comment la rendre lisible (GDD §10, question 3).
+- The dependency graph between dishes comes from `USectorRegistry` (see [world.md](world.md)).
+- When a critical mission passes a time threshold, `FMissionScheduler` creates the dependent missions with their own timer.
+- **[Open]** What concretely triggers a cascade and how to make it readable (GDD §10, question 3).
 
-## L'indice radio et la préparation
+## The radio clue and preparation
 
-- **[Décidé]** L'ordre de mission est incomplet : un indice est à interpréter pour deviner les pièces à charger.
-- Chaque `FFaultDefinition` (voir [reparation.md](reparation.md)) porte ses indices radio et ses pièces probables. La mission n'expose que l'indice, jamais la liste.
+- **[Decided]** The work order is incomplete: a clue must be interpreted to guess which parts to load.
+- Each `FFaultDefinition` (see [repair.md](repair.md)) carries its radio clues and likely parts. The mission only exposes the clue, never the list.
 
-## Données
+## Data
 
-- `Data/Missions/Urgency.json` : niveaux d'urgence, marge de délai, récompense, pénalité de retard.
-- `Data/Missions/RadioLines.json` : textes radio par type de message.
-- Les pannes elles-mêmes sont dans `Data/Repair/Faults.json`.
+- `Data/Missions/Urgency.json`: urgency levels, deadline margin, reward, late penalty.
+- `Data/Missions/RadioLines.json`: radio texts by message type.
+- The faults themselves are in `Data/Repair/Faults.json`.
 
-## Points ouverts
+## Open points
 
-- **[Ouvert]** Plusieurs urgences simultanées : limite, file d'attente, ou chaos assumé (GDD §10, question 4).
-- **[Ouvert]** Ton de la voix radio : froide et procédurale, ou plus humaine (GDD §8).
-- **[Ouvert]** Quêtes annexes du bureau de poste : même système que les missions avec une urgence `Maintenance`, ou système à part.
+- **[Open]** Several simultaneous emergencies: limit, queue, or embraced chaos (GDD §10, question 4).
+- **[Open]** Tone of the radio voice: cold and procedural, or more human (GDD §8).
+- **[Open]** Post office side quests: same system as missions with a `Maintenance` urgency, or a separate system.

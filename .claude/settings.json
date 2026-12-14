@@ -1,0 +1,63 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-settings.json",
+	"permissions": {
+		"allow": [
+			"PowerShell(.\\Scripts\\Build.ps1*)",
+			"PowerShell(.\\Scripts\\Test.ps1*)",
+			"PowerShell(.\\Scripts\\GenerateProjectFiles.ps1*)",
+			"PowerShell(.\\Scripts\\Doctor.ps1*)",
+			"PowerShell(& .\\Scripts\\*)",
+			"Bash(powershell -NoProfile -File Scripts/Build.ps1*)",
+			"Bash(powershell -NoProfile -File Scripts/Test.ps1*)",
+			"Bash(powershell -NoProfile -File Scripts/GenerateProjectFiles.ps1*)",
+			"Bash(powershell -NoProfile -File Scripts/Doctor.ps1*)",
+			"Bash(git status*)",
+			"Bash(git diff*)",
+			"Bash(git log*)",
+			"Bash(git show*)",
+			"Bash(git branch*)",
+			"Bash(git switch*)",
+			"Bash(git checkout -b *)",
+			"Bash(git add *)",
+			"Bash(git commit *)",
+			"Bash(git fetch*)",
+			"Bash(git lfs status*)",
+			"PowerShell(git status*)",
+			"PowerShell(git diff*)",
+			"PowerShell(git log*)",
+			"PowerShell(git show*)",
+			"PowerShell(git branch*)",
+			"Edit(Source/**)",
+			"Edit(Config/**)",
+			"Edit(Data/**)",
+			"Edit(docs/**)",
+			"Edit(Scripts/**)"
+		],
+		"ask": [
+			"Bash(git push*)",
+			"PowerShell(git push*)",
+			"Bash(gh pr create*)",
+			"Bash(gh pr merge*)",
+			"Bash(git merge*)",
+			"Bash(git rebase*)",
+			"Bash(git reset --hard*)",
+			"Edit(.claude/**)",
+			"Edit(Silicate.uproject)"
+		],
+		"deny": [
+			"Edit(Content/**)",
+			"Edit(**/*.uasset)",
+			"Edit(**/*.umap)",
+			"Edit(Binaries/**)",
+			"Edit(Intermediate/**)",
+			"Edit(DerivedDataCache/**)",
+			"Bash(git push --force*)",
+			"Bash(git push -f*)",
+			"Bash(git push origin main*)",
+			"Bash(git push origin HEAD:main*)",
+			"PowerShell(git push --force*)",
+			"PowerShell(git push -f*)",
+			"PowerShell(git push origin main*)"
+		]
+	}
+}

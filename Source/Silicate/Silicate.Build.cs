@@ -16,8 +16,8 @@ public class Silicate : ModuleRules
 			"GameplayTags"
 		});
 
-		// Ajouter ici les modules au fur et à mesure des besoins
-		// (ex. "ChaosVehicles" quand le van sera implémenté, "UMG" pour l'interface).
+		// Add modules here as they become needed
+		// (e.g. "ChaosVehicles" when the van is implemented, "UMG" for the UI).
 		PrivateDependencyModuleNames.AddRange(new string[] { });
 	}
 }

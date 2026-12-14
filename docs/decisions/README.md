@@ -1,9 +1,9 @@
-# Décisions techniques
+# Technical decisions
 
-Une fiche courte par décision technique importante (format « ADR » : contexte, décision, conséquences). On ne modifie pas une décision passée : on en écrit une nouvelle qui la remplace.
+One short sheet per important technical decision ("ADR" format: context, decision, consequences). A past decision is not edited: a new one is written to replace it.
 
-| N° | Décision | Statut |
+| No. | Decision | Status |
 | --- | --- | --- |
-| [0001](0001-version-unreal.md) | Unreal Engine 5.8 | Accepté |
-| [0002](0002-cpp-et-blueprint.md) | Logique en C++, contenu en Blueprint, données en texte | Accepté |
-| [0003](0003-git-lfs.md) | Assets binaires dans Git LFS | Accepté |
+| [0001](0001-unreal-version.md) | Unreal Engine 5.9 | Accepted |
+| [0002](0002-cpp-and-blueprint.md) | Logic in C++, content in Blueprint, data in text | Accepted |
+| [0003](0003-git-lfs.md) | Binary assets in Git LFS | Accepted |

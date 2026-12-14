@@ -1,11 +1,11 @@
-# Données de jeu (texte)
+# Game data (text)
 
-Sources texte des DataTables du jeu : pannes, pièces, améliorations, barèmes. Un fichier par table, rangé par système :
+Text sources of the game's DataTables: faults, parts, upgrades, scales. One file per table, organized by system:
 
 ```
-Data/<Système>/<Nom>.json   ↔   Content/Silicate/Data/DT_<Nom>
+Data/<System>/<Name>.json   ↔   Content/Silicate/Data/DT_<Name>
 ```
 
-Chaque fichier correspond à une struct `F...Row` dans `Source/Silicate/`. Les agents modifient ces fichiers ; l'éditeur les réimporte (réimport automatique activé dans `Config/DefaultEditor.ini`). Voir [docs/conventions.md](../docs/conventions.md#données-data).
+Each file matches an `F...Row` struct in `Source/Silicate/`. Agents edit these files; the editor reimports them (auto-reimport enabled in `Config/DefaultEditor.ini`). See [docs/conventions.md](../docs/conventions.md#data-data).
 
-Vide pour l'instant : les premières tables arrivent avec le prototype (J1).
+Empty for now: the first tables arrive with the prototype (M1).

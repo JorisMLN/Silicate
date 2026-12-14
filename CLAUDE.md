@@ -1,87 +1,100 @@
-# CLAUDE.md : guide pour les agents
+# CLAUDE.md: guide for agents
 
-Ce fichier est lu en premier par Claude Code (et tout autre agent) qui travaille sur Silicate. Il dit quoi lire, comment le projet est organisé et ce qu'un agent peut ou ne peut pas faire. Les humains peuvent le lire aussi : c'est la carte du projet.
+Claude Code (and any other agent) working on Silicate reads this file first. It says what to read, how the project is organized and what an agent can or cannot do. Humans can read it too: it is the project map.
 
-## Le projet en bref
+## The project in brief
 
-Silicate est un jeu solo sous **Unreal Engine 5.8**, développé par une seule personne (Jo). On y incarne un technicien transhumain qui répare des radiotélescopes dans un désert de sel avec son van-atelier. Piliers : puzzles de réparation pédagogiques, gestion du van, planning de pannes à urgence variable, solitude.
+Silicate is a single-player game on **Unreal Engine 5.9**, developed by one person (Jo), who is new to Unreal. The player is a transhuman technician repairing radio telescopes in a salt desert with a workshop van. Pillars: educational repair puzzles, van management, a schedule of faults with varying urgency, solitude.
 
-Avant toute tâche de gameplay, lire :
+Before any gameplay task, read:
 
-1. [docs/game-design.md](docs/game-design.md) : la conception (ce qui est décidé, en piste ou ouvert).
-2. [docs/architecture/README.md](docs/architecture/README.md) : comment le jeu est découpé en systèmes.
-3. La fiche du système concerné dans `docs/architecture/`.
-4. [docs/conventions.md](docs/conventions.md) : nommage, dossiers, style.
+1. [docs/game-design.md](docs/game-design.md): the design (what is decided, a lead, or open).
+2. [docs/architecture/README.md](docs/architecture/README.md): how the game is split into systems.
+3. The sheet of the relevant system in `docs/architecture/`.
+4. [docs/conventions.md](docs/conventions.md): naming, folders, style.
 
-Le lore est dans [docs/lore.md](docs/lore.md). Les décisions techniques sont dans [docs/decisions/](docs/decisions/).
+The lore is in [docs/lore.md](docs/lore.md) (in French). Technical decisions are in [docs/decisions/](docs/decisions/).
 
-## Règle d'or : ne jamais trancher un point [Ouvert]
+## Golden rule: never settle an [Open] point
 
-Les docs marquent chaque point **[Décidé]**, **[Piste]** ou **[Ouvert]**. Un agent :
+The docs mark each point **[Decided]**, **[Lead]** or **[Open]**. An agent:
 
-- implémente ce qui est **[Décidé]** ;
-- peut implémenter une **[Piste]** en le signalant dans sa PR ;
-- ne tranche **jamais** un point **[Ouvert]** : il le laisse paramétrable, ou il pose la question à Jo.
+- implements what is **[Decided]**;
+- may implement a **[Lead]**, flagging it in its PR;
+- **never** settles an **[Open]** point: it leaves it configurable, or asks Jo.
 
-Quand une décision est prise en cours de route, la noter dans le doc concerné (et dans `docs/decisions/` si elle est technique).
+The lore bible, written in French, uses the same markers in French: **[Décidé]** = [Decided], **[Ouvert]** = [Open], "Piste" = lead.
 
-## Ce qu'un agent peut et ne peut pas faire
+When a decision is made along the way, record it in the relevant doc (and in `docs/decisions/` if it is technical).
 
-Unreal stocke une grande partie du projet dans des fichiers binaires (`.uasset`, `.umap`). Un agent ne peut ni les lire ni les modifier. D'où la répartition :
+## What an agent can and cannot do
 
-| Un agent peut | Jo fait dans l'éditeur |
+Unreal stores much of the project in binary files (`.uasset`, `.umap`). An agent can neither read nor edit them. Hence the split:
+
+| An agent can | Jo does in the editor |
 | --- | --- |
-| Écrire et relire le C++ (`Source/`) | Créer les Blueprints enfants des classes C++ |
-| Modifier la config (`Config/*.ini`, Gameplay Tags) | Construire les cartes, placer les acteurs |
-| Écrire les données texte (`Data/*.json`, `*.csv`) | Réimporter les données dans leurs DataTables |
-| Écrire les tests d'automatisation | Régler l'art, le son, l'éclairage |
-| Écrire la doc | Tester le ressenti en jeu |
+| Write and review C++ (`Source/`) | Create child Blueprints of the C++ classes |
+| Edit config (`Config/*.ini`, Gameplay Tags) | Build maps, place actors |
+| Write text data (`Data/*.json`, `*.csv`) | Reimport data into their DataTables |
+| Write automation tests | Tune art, sound, lighting |
+| Write docs | Playtest the feel |
 
-Conséquences pour le code :
+Consequences for the code:
 
-- **Toute la logique de jeu est en C++.** Les Blueprints servent à assembler le contenu et à régler des valeurs, pas à porter des règles.
-- **Les données de réglage vivent en texte** dans `Data/` (JSON ou CSV) et sont importées en DataTables. Pas de valeurs magiques cachées dans un asset binaire.
-- **Les règles sont testables sans l'éditeur** : séparer le modèle (structs et classes C++ pures, sans monde ni acteur) de sa représentation (acteurs, composants, widgets). Voir [docs/architecture/README.md](docs/architecture/README.md).
-- Quand une tâche demande un geste dans l'éditeur (créer un Blueprint, brancher un asset), l'agent l'écrit dans la description de sa PR, section « À faire dans l'éditeur ».
+- **All game logic is in C++.** Blueprints assemble content and tune values; they do not carry rules.
+- **Tuning data lives in text** in `Data/` (JSON or CSV) and is imported into DataTables. No magic values hidden in a binary asset.
+- **Rules are testable without the editor**: separate the model (pure C++ structs and classes, no world or actor) from its representation (actors, components, widgets). See [docs/architecture/README.md](docs/architecture/README.md).
+- When a task needs a step in the editor (create a Blueprint, hook up an asset), the agent writes it in its PR description, under "To do in the editor".
 
-## Organisation du dépôt
-
-```
-Silicate.uproject        Projet Unreal (moteur 5.8)
-Source/Silicate/         Module de jeu C++ unique
-  Public/ Private/       En-têtes et implémentations, rangés par système (voir conventions)
-  Private/Tests/         Tests d'automatisation
-Config/                  Réglages du moteur et Gameplay Tags (texte)
-Content/                 Assets Unreal (binaires, Git LFS) : jamais modifiés par un agent
-Data/                    Données de jeu en texte (pannes, pièces, améliorations...)
-docs/                    Conception, lore, architecture, conventions, décisions
-```
-
-## Compiler et tester
-
-Ces commandes tournent sur la machine de Jo (Windows, Unreal 5.8 installé). Remplacer `<UE>` par le dossier du moteur (souvent `C:\Program Files\Epic Games\UE_5.8`) et `<Projet>` par le chemin du dépôt.
-
-Compiler l'éditeur :
+## Repository layout
 
 ```
-"<UE>\Engine\Build\BatchFiles\Build.bat" SilicateEditor Win64 Development -Project="<Projet>\Silicate.uproject" -WaitMutex
+Silicate.uproject        Unreal project (engine 5.9)
+Source/Silicate/         Single C++ game module
+  Public/ Private/       Headers and implementations, organized by system (see conventions)
+  Private/Tests/         Automation tests
+Config/                  Engine settings and Gameplay Tags (text)
+Content/                 Unreal assets (binary, Git LFS): never modified by an agent
+Data/                    Game data in text (faults, parts, upgrades...)
+docs/                    Design, lore, architecture, conventions, decisions
+Scripts/                 PowerShell scripts: build, test, regenerate, diagnose
+.claude/                 Shared Claude Code settings, skills and subagents
 ```
 
-Lancer les tests (sans fenêtre) :
+## Build and test
 
-```
-"<UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "<Projet>\Silicate.uproject" -ExecCmds="Automation RunTests Silicate; Quit" -unattended -nopause -NullRHI -log
-```
+These commands run on Jo's machine (Windows). The scripts in `Scripts/` find the engine on their own: they read the version in `Silicate.uproject` and look up its folder in the Windows registry. To force another engine, set `SILICATE_UE_ROOT`. Run them from the repository root, in PowerShell:
 
-L'éditeur de code est **VS Code** (voir [docs/setup.md](docs/setup.md)). Après ajout ou suppression de fichiers C++, régénérer l'espace de travail : dans l'éditeur Unreal, *Tools > Refresh Visual Studio Code Project*. Dans VS Code, la tâche `SilicateEditor Win64 Development Build` (*Terminal > Run Build Task*) compile, et la configuration de lancement `Launch SilicateEditor (Development)` démarre l'éditeur sous débogueur.
+| Need | Command | Claude Code skill |
+| --- | --- | --- |
+| Build the editor | `.\Scripts\Build.ps1` | `/build` |
+| Run the tests (no window) | `.\Scripts\Test.ps1 [-Filter Silicate.Repair]` | `/test` |
+| Regenerate the VS Code workspace | `.\Scripts\GenerateProjectFiles.ps1` | `/generate-project-files` |
+| Check the install (engine, MSVC, SDK) | `.\Scripts\Doctor.ps1` | `/doctor` |
 
-**Agent dans le cloud :** le moteur n'y est pas installé, donc impossible de compiler. L'agent le dit clairement dans sa PR (« non compilé ») et Jo compile, ou l'agent passe par une session sur la machine de Jo.
+An agent's loop after changing `Source/`: build, then test, before proposing the PR. After adding or removing a C++ file, also regenerate the workspace.
 
-## Façon de travailler
+The `.claude/` folder holds the shared Claude Code settings (`settings.json`: permissions), these skills and the subagents. The permissions allow without asking: the scripts above, reading git, local commits, and editing `Source/`, `Config/`, `Data/`, `docs/`, `Scripts/`. They ask before any `git push`, merge or change to `.claude/`. They forbid any write to `Content/` and binary assets. Personal settings: `.claude/settings.local.json` (ignored by Git).
 
-- Une tâche = une branche = une PR. Ne jamais pousser sur `main`, ne jamais fusionner sans l'accord de Jo.
-- Petites PR : un système ou une fonctionnalité à la fois.
-- Description de PR : ce qui change, comment le tester, ce qui reste à faire dans l'éditeur, les points [Ouvert] rencontrés.
-- Messages de commit en français, à l'impératif (« Ajouter le modèle de circuit »).
-- Mettre à jour la doc d'architecture dans la même PR que le code qui la contredit.
-- Langue : docs, commentaires et messages en français ; identifiants de code en anglais (convention Unreal).
+### Subagents
+
+`.claude/agents/` defines two subagents, to be chained for a coding task:
+
+1. **`developer`** (Sonnet model, fast and cheap): implements, builds, tests and commits locally.
+2. **`reviewer`** (Opus model, more rigorous, read-only): reviews the diff against `main` with an Unreal checklist (garbage collection and `UPROPERTY`, macros, performance, project architecture, tests) and returns a report ranked by severity.
+
+If the reviewer says "needs work", send its report back to the developer, then review again. To invoke them: "use the developer agent to…", then "have the reviewer agent review it".
+
+The code editor is **VS Code** (see [docs/setup.md](docs/setup.md)). In the Unreal editor, *Tools > Refresh Visual Studio Code Project* does the same as `GenerateProjectFiles.ps1`. In VS Code, the `SilicateEditor Win64 Development Build` task (*Terminal > Run Build Task*) builds, and the `Launch SilicateEditor (Development)` launch configuration starts the editor under the debugger.
+
+**Agent in the cloud:** the engine is not installed there, so building is impossible. The agent says so clearly in its PR ("not built") and Jo builds, or the agent works through a session on Jo's machine.
+
+## Way of working
+
+- One task = one branch = one PR. Never push to `main`, never merge without Jo's approval.
+- Small PRs: one system or feature at a time.
+- PR description: what changes, how to test it, what remains to do in the editor, [Open] points encountered.
+- Commit messages in English, imperative mood ("Add the circuit model").
+- Update the architecture doc in the same PR as the code that contradicts it.
+- Language: English everywhere (code, comments, docs, commits, PRs), except the lore bible `docs/lore.md`, which stays in French.
+- Jo is new to Unreal: explain errors and Unreal concepts simply when reporting to Jo.

@@ -1,95 +1,95 @@
 # Conventions
 
-Règles communes au code, aux assets et aux données. Elles suivent le [standard de codage d'Unreal](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) sauf mention contraire.
+Rules shared by code, assets and data. They follow the [Unreal coding standard](https://dev.epicgames.com/documentation/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine) unless stated otherwise.
 
-## Langue
+## Language
 
-- Identifiants de code (classes, fonctions, variables) : **anglais**.
-- Commentaires, docs, messages de commit et de PR : **français**.
-- Textes affichés au joueur : jamais en dur dans le code, toujours via `FText` et les tables de chaînes (localisation prévue).
+- **English everywhere**: code identifiers, comments, docs, commit messages, PRs, agent and command names.
+- Single exception: the lore bible [lore.md](lore.md) stays in French.
+- Player-facing text: never hard-coded, always through `FText` and string tables (localization planned).
 
 ## C++
 
-### Préfixes Unreal
+### Unreal prefixes
 
-| Préfixe | Pour | Exemple |
+| Prefix | For | Example |
 | --- | --- | --- |
-| `A` | Acteur | `AVanPawn`, `ARepairStation` |
-| `U` | UObject, composant, sous-système | `UVanCargoComponent`, `UMissionSubsystem` |
-| `F` | Struct ou classe C++ pure | `FCircuitModel`, `FMissionInstance` |
+| `A` | Actor | `AVanPawn`, `ARepairStation` |
+| `U` | UObject, component, subsystem | `UVanCargoComponent`, `UMissionSubsystem` |
+| `F` | Struct or plain C++ class | `FCircuitModel`, `FMissionInstance` |
 | `E` | Enum (`enum class`) | `EMissionState` |
 | `I` | Interface | `IRepairable` |
 
-### Rangement
+### Layout
 
-Un sous-dossier par système, le même dans `Public/` et `Private/` :
+One subfolder per system, the same in `Public/` and `Private/`:
 
 ```
 Source/Silicate/
   Public/Core/        Public/Van/       Public/Repair/
   Public/Missions/    Public/Travel/    Public/World/
   Public/Economy/     Public/UI/
-  Private/...         (même découpage)
-  Private/Tests/<Système>/
+  Private/...         (same split)
+  Private/Tests/<System>/
 ```
 
-Les noms de systèmes correspondent aux fiches de [architecture/](architecture/README.md).
+System names match the sheets in [architecture/](architecture/README.md).
 
-### Modèle et représentation
+### Model and representation
 
-- Le **modèle** (règles, état, calculs) est une struct ou une classe `F...` sans dépendance au monde (`UWorld`), aux acteurs ou au rendu. Il est testable en test unitaire.
-- La **représentation** (acteur, composant, widget) possède un modèle, lui transmet les actions du joueur et affiche son état.
-- Les systèmes communiquent par **délégués** (`DECLARE_DYNAMIC_MULTICAST_DELEGATE...`) et par **sous-systèmes**, pas par des références directes croisées.
+- The **model** (rules, state, computations) is an `F...` struct or class with no dependency on the world (`UWorld`), actors or rendering. It is unit-testable.
+- The **representation** (actor, component, widget) owns a model, forwards the player's actions to it and displays its state.
+- Systems communicate through **delegates** (`DECLARE_DYNAMIC_MULTICAST_DELEGATE...`) and **subsystems**, not through direct cross-references.
 
 ### Style
 
-- Tabulations, accolades sur leur propre ligne (style Unreal). Voir `.editorconfig`.
-- `UPROPERTY` exposées à l'éditeur : `EditDefaultsOnly` pour les réglages, `VisibleAnywhere` pour l'état observable, catégorie = nom du système (`Category = "Van"`).
-- Pas de `Tick` sans raison : préférer timers et événements.
-- Logs via `LogSilicate` (ou une catégorie par système quand le volume le justifie).
+- Tabs, braces on their own line (Unreal style). See `.editorconfig`.
+- `UPROPERTY` exposed to the editor: `EditDefaultsOnly` for tuning, `VisibleAnywhere` for observable state, category = system name (`Category = "Van"`).
+- No `Tick` without a reason: prefer timers and events.
+- Logging through `LogSilicate` (or one category per system when the volume justifies it).
 
 ## Tests
 
-- Tests d'automatisation Unreal dans `Private/Tests/<Système>/`, nom de test `Silicate.<Système>.<Cas>` (ex. `Silicate.Repair.FuseBlowsOnOvercurrent`).
-- Chaque règle de modèle a au moins un test. Les tests de modèle n'ont pas besoin de monde (`EditorContext | EngineFilter`).
+- Unreal automation tests in `Private/Tests/<System>/`, test name `Silicate.<System>.<Case>` (e.g. `Silicate.Repair.FuseBlowsOnOvercurrent`).
+- Every model rule has at least one test. Model tests need no world (`EditorContext | EngineFilter`).
 
 ## Assets (Content/)
 
-Tout le contenu du jeu sous `Content/Silicate/`, rangé par système puis par type :
+All game content under `Content/Silicate/`, organized by system then by type:
 
 ```
 Content/Silicate/
   Maps/          Van/          Repair/        Dishes/
   Missions/      Environment/  UI/            Audio/
-  Data/          (DataTables importées depuis Data/)
-  Core/          (GameMode, PlayerController, réglages globaux)
+  Data/          (DataTables imported from Data/)
+  Core/          (GameMode, PlayerController, global settings)
 ```
 
-Préfixes d'assets :
+Asset prefixes:
 
-| Préfixe | Type | Préfixe | Type |
+| Prefix | Type | Prefix | Type |
 | --- | --- | --- | --- |
-| `BP_` | Blueprint | `L_` | Carte (level) |
+| `BP_` | Blueprint | `L_` | Map (level) |
 | `WBP_` | Widget Blueprint | `DT_` | DataTable |
 | `DA_` | Data Asset | `SM_` | Static Mesh |
-| `SK_` | Skeletal Mesh | `M_` / `MI_` | Matériau / instance |
-| `T_` | Texture | `PM_` | Matériau physique |
-| `IA_` / `IMC_` | Input Action / Mapping Context | `S_` / `SC_` | Son / Sound Cue |
+| `SK_` | Skeletal Mesh | `M_` / `MI_` | Material / instance |
+| `T_` | Texture | `PM_` | Physical material |
+| `IA_` / `IMC_` | Input Action / Mapping Context | `S_` / `SC_` | Sound / Sound Cue |
 
-## Données (Data/)
+## Data (Data/)
 
-- Fichiers JSON ou CSV, un par DataTable : `Data/<Système>/<Nom>.json` ↔ `Content/Silicate/Data/DT_<Nom>`.
-- Chaque fichier correspond à une struct `F...Row : public FTableRowBase` dans le code. Changer la struct implique de mettre à jour le fichier dans la même PR.
-- Identifiants de lignes en `PascalCase` anglais (`RedWire`, `Fuse10A`).
+- JSON or CSV files, one per DataTable: `Data/<System>/<Name>.json` ↔ `Content/Silicate/Data/DT_<Name>`.
+- Each file matches an `F...Row : public FTableRowBase` struct in the code. Changing the struct means updating the file in the same PR.
+- Row identifiers in English `PascalCase` (`RedWire`, `Fuse10A`).
 
 ## Gameplay Tags
 
-- Déclarés dans `Config/DefaultGameplayTags.ini` (texte, modifiable par un agent).
-- Hiérarchie `Système.Catégorie.Valeur` : `Mission.Urgency.Critical`, `Terrain.Salt.Soft`, `Resource.Fuel`.
-- Toujours un `DevComment` qui renvoie au doc de conception.
+- Declared in `Config/DefaultGameplayTags.ini` (text, editable by an agent).
+- Hierarchy `System.Category.Value`: `Mission.Urgency.Critical`, `Terrain.Salt.Soft`, `Resource.Fuel`.
+- Always a `DevComment` that points to the design doc.
 
 ## Git
 
-- Branche par tâche, PR vers `main`, fusion après relecture de Jo.
-- Commits en français, à l'impératif, une idée par commit.
-- Assets binaires en Git LFS (voir `.gitattributes`). Pour une carte ou un asset sur lequel on travaille longtemps, le verrouiller : `git lfs lock Content/Silicate/Maps/L_Prototype.umap`.
+- One branch per task, PR to `main`, merged after Jo's review.
+- Commits in English, imperative mood ("Add the circuit model"), one idea per commit.
+- Binary assets in Git LFS (see `.gitattributes`). For a map or asset worked on for a long time, lock it: `git lfs lock Content/Silicate/Maps/L_Prototype.umap`.

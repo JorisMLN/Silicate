@@ -1,45 +1,45 @@
-# Système Van
+# Van system
 
-Le van est à la fois véhicule, base mobile, atelier et personnage (son IA). Conception : [game-design.md §5](../game-design.md).
+The van is at once a vehicle, a mobile base, a workshop and a character (its AI). Design: [game-design.md §5](../game-design.md).
 
-## Responsabilités
+## Responsibilities
 
-- **Conduite** physique, dépendante de la configuration du van et du terrain.
-- **Ressources** : carburant, batterie, usure.
-- **Chargement** : inventaire limité de pièces et consommables, préparé avant chaque départ.
-- **Améliorations** : pneus, châssis, renforts, tourelle, qui modifient conduite et capacités.
-- **IA de bord** : dialogue, état du van, conseils, indices sur les pannes.
+- Physical **driving**, depending on the van's configuration and the terrain.
+- **Resources**: fuel, battery, wear.
+- **Cargo**: limited inventory of parts and consumables, prepared before each departure.
+- **Upgrades**: tires, chassis, reinforcements, turret, which change driving and capabilities.
+- **Onboard AI**: dialogue, van status, advice, clues about faults.
 
-## Classes prévues
+## Planned classes
 
-| Classe | Type | Rôle |
+| Class | Type | Role |
 | --- | --- | --- |
-| `AVanPawn` | `AWheeledVehiclePawn` (Chaos Vehicles) | Le van conduisible. Porte les composants ci-dessous |
-| `UVanResourcesComponent` | Composant | Carburant, batterie, usure. Consommation selon vitesse, terrain, météo |
-| `UVanCargoComponent` | Composant | Chargement : ajout, retrait, consommation de pièces. Événement `OnCargoChanged` |
-| `FCargoModel` | struct | Règles du chargement (capacité, poids, volume). Pur, testé |
-| `UVanLoadoutComponent` | Composant | Améliorations installées ; calcule le profil de conduite résultant |
-| `FVanLoadout` | struct | Liste des améliorations et leurs effets cumulés. Pur, testé |
-| `UVanAIComponent` | Composant | IA de bord : écoute les événements des autres systèmes et choisit une réplique |
+| `AVanPawn` | `AWheeledVehiclePawn` (Chaos Vehicles) | The drivable van. Carries the components below |
+| `UVanResourcesComponent` | Component | Fuel, battery, wear. Consumption by speed, terrain, weather |
+| `UVanCargoComponent` | Component | Cargo: adding, removing, consuming parts. Event `OnCargoChanged` |
+| `FCargoModel` | struct | Cargo rules (capacity, weight, volume). Pure, tested |
+| `UVanLoadoutComponent` | Component | Installed upgrades; computes the resulting driving profile |
+| `FVanLoadout` | struct | List of upgrades and their combined effects. Pure, tested |
+| `UVanAIComponent` | Component | Onboard AI: listens to other systems' events and picks a line |
 
-## Données
+## Data
 
-- `Data/Van/Parts.json` : pièces et consommables (fil rouge, fusible 10 A, contacteur...), poids, volume, prix, délai de commande.
-- `Data/Van/Upgrades.json` : améliorations, prix, effets (adhérence par terrain, consommation, capacité de chargement).
-- `Data/Van/AILines.json` : répliques de l'IA par événement et par niveau de familiarité (froide au début, plus d'humour ensuite).
+- `Data/Van/Parts.json`: parts and consumables (red wire, 10 A fuse, contactor...), weight, volume, price, order lead time.
+- `Data/Van/Upgrades.json`: upgrades, prices, effects (grip per terrain, consumption, cargo capacity).
+- `Data/Van/AILines.json`: AI lines per event and per familiarity level (cold at first, more humor later).
 
-## Conduite et terrain
+## Driving and terrain
 
-La conduite passe par Chaos Vehicles. Le terrain est porté par des **matériaux physiques** (`PM_SaltHard`, `PM_SaltSoft`, `PM_Sand`, `PM_Rock`), chacun associé à un tag `Terrain.*`. Le profil de conduite du van (venu de `FVanLoadout`) donne, pour chaque terrain, un multiplicateur d'adhérence, de résistance et de consommation. Le même profil sert à l'estimation des trajets : voir [trajets.md](trajets.md).
+Driving goes through Chaos Vehicles. Terrain is carried by **physical materials** (`PM_SaltHard`, `PM_SaltSoft`, `PM_Sand`, `PM_Rock`), each tied to a `Terrain.*` tag. The van's driving profile (from `FVanLoadout`) gives, for each terrain, a grip, resistance and consumption multiplier. The same profile feeds trip estimation: see [travel.md](travel.md).
 
-## L'IA du van
+## The van AI
 
-- **[Décidé]** Personnage à part entière, froid et technique au début, puis avec plus d'humour. L'humour donne des indications.
-- **[Piste]** Architecture par événements : chaque système émet ses événements, `UVanAIComponent` les écoute, choisit une réplique dans `AILines.json` selon le contexte et un compteur de familiarité. Pas de génération de texte à la volée.
-- **[Ouvert]** Ce qu'elle peut faire seule et ses limites (GDD §5.5). Elle ne résout jamais un puzzle à la place du joueur.
+- **[Decided]** A full character, cold and technical at first, then more humorous. The humor gives hints.
+- **[Lead]** Event-driven architecture: each system emits its events, `UVanAIComponent` listens, picks a line from `AILines.json` based on context and a familiarity counter. No on-the-fly text generation.
+- **[Open]** What it can do on its own and its limits (GDD §5.5). It never solves a puzzle for the player.
 
-## Points ouverts
+## Open points
 
-- **[Ouvert]** Rôle exact de la tourelle (GDD §9).
-- **[Ouvert]** Le van est-il conduit en vue intérieure, extérieure, ou les deux.
-- **[Ouvert]** Inventaire à la grille (forme des pièces) ou simple capacité poids/volume.
+- **[Open]** Exact role of the turret (GDD §9).
+- **[Open]** Is the van driven from an interior view, exterior view, or both.
+- **[Open]** Grid inventory (part shapes) or simple weight/volume capacity.

@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "5.9",
 	"Category": "",
-	"Description": "Silicate : technicien transhumain, van-atelier et radiotélescopes sur Leris IV.",
+	"Description": "Silicate: transhuman technician, workshop van and radio telescopes on Leris IV.",
 	"Modules": [
 		{
 			"Name": "Silicate",
