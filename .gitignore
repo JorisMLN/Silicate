@@ -8,7 +8,8 @@ Build/*
 Build/*/**
 !Build/*/PakBlacklist*.txt
 .vs/
-.vscode/
+.vscode/*
+!.vscode/extensions.json
 .idea/
 *.sln
 *.suo
@@ -44,3 +45,9 @@ Plugins/**/Intermediate/
 # Système
 .DS_Store
 Thumbs.db
+
+# Espace de travail VS Code (généré par Unreal)
+*.code-workspace
+
+# Claude Code : réglages locaux
+.claude/settings.local.json
