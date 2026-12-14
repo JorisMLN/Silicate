@@ -73,7 +73,7 @@ Lancer les tests (sans fenêtre) :
 "<UE>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "<Projet>\Silicate.uproject" -ExecCmds="Automation RunTests Silicate; Quit" -unattended -nopause -NullRHI -log
 ```
 
-Régénérer les fichiers de projet de l'IDE après ajout ou suppression de fichiers C++ : clic droit sur `Silicate.uproject` > *Generate Visual Studio project files* (Rider le fait tout seul).
+L'éditeur de code est **VS Code** (voir [docs/setup.md](docs/setup.md)). Après ajout ou suppression de fichiers C++, régénérer l'espace de travail : dans l'éditeur Unreal, *Tools > Refresh Visual Studio Code Project*. Dans VS Code, la tâche `SilicateEditor Win64 Development Build` (*Terminal > Run Build Task*) compile, et la configuration de lancement `Launch SilicateEditor (Development)` démarre l'éditeur sous débogueur.
 
 **Agent dans le cloud :** le moteur n'y est pas installé, donc impossible de compiler. L'agent le dit clairement dans sa PR (« non compilé ») et Jo compile, ou l'agent passe par une session sur la machine de Jo.
 

@@ -18,4 +18,4 @@ Le projet est développé par une seule personne avec l'aide d'agents (Claude Co
 - Un agent peut développer, relire et tester un système presque entier.
 - Chaque PR liste les gestes à faire dans l'éditeur (créer un Blueprint enfant, réimporter une DataTable).
 - Prototyper une idée vite reste possible en Blueprint, mais une règle validée est reportée en C++.
-- Il faut un IDE C++ (Rider ou Visual Studio 2022) et les compilations prennent du temps.
+- Il faut le compilateur C++ de Microsoft (MSVC, installé via Visual Studio) et les compilations prennent du temps. L'éditeur de code est VS Code, voir [docs/setup.md](../setup.md).
