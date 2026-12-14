@@ -1,5 +1,5 @@
-// Test de fumée : vérifie que le module se charge et que la chaîne de tests fonctionne.
-// Lancer : voir la section « Tests » de CLAUDE.md.
+// Smoke test: checks that the module loads and that the test pipeline works.
+// Run: see the "Build and test" section of CLAUDE.md.
 
 #include "Misc/AutomationTest.h"
 #include "SilicateGameModeBase.h"
@@ -12,7 +12,7 @@ IMPLEMENT_SIMPLE_AUTOMATION_TEST(FSilicateSmokeTest, "Silicate.Smoke.ModuleLoads
 bool FSilicateSmokeTest::RunTest(const FString& Parameters)
 {
 	const UClass* GameModeClass = ASilicateGameModeBase::StaticClass();
-	TestNotNull(TEXT("La classe du mode de jeu est enregistrée"), GameModeClass);
+	TestNotNull(TEXT("The game mode class is registered"), GameModeClass);
 	return true;
 }
 

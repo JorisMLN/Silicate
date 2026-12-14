@@ -5,9 +5,9 @@
 #include "SilicateGameModeBase.generated.h"
 
 /**
- * Mode de jeu par défaut de Silicate.
- * Volontairement vide : les systèmes (van, missions, trajets, puzzles) vivent dans
- * leurs propres sous-systèmes et composants, pas ici. Voir docs/architecture/.
+ * Default game mode of Silicate.
+ * Intentionally empty: the systems (van, missions, travel, puzzles) live in
+ * their own subsystems and components, not here. See docs/architecture/.
  */
 UCLASS()
 class SILICATE_API ASilicateGameModeBase : public AGameModeBase

@@ -1,19 +1,19 @@
 # Silicate
 
-Nom de code provisoire. Jeu solo sous Unreal Engine 5.8.
+Provisional code name. Single-player game on Unreal Engine 5.9.
 
-Sur Leris IV, planète relais de communication, on incarne un technicien transhumain (une conscience humaine dans un corps mécanique) sous contrat éternel avec Interstellar Com Corp. Avec son van-atelier et son IA de bord, il répare d'immenses radiotélescopes dans un désert de sel.
+On Leris IV, a communications relay planet, you play a transhuman technician (a human consciousness in a mechanical body) under an eternal contract with Interstellar Com Corp. With a workshop van and its onboard AI, they repair huge radio telescopes in a salt desert.
 
-Le projet sort de la phase de conception : le squelette Unreal est en place, le prototype de la boucle de jeu est la prochaine étape.
+The project is leaving the design phase: the Unreal skeleton is in place, and the game loop prototype is the next step.
 
 ## Documents
 
-- [Document de conception](docs/game-design.md)
-- [Bible de lore](docs/lore.md)
-- [Architecture des systèmes](docs/architecture/README.md)
+- [Game design document](docs/game-design.md)
+- [Lore bible](docs/lore.md) (in French)
+- [System architecture](docs/architecture/README.md)
 - [Conventions](docs/conventions.md)
-- [Décisions techniques](docs/decisions/README.md)
-- [Feuille de route](docs/roadmap.md)
-- [Mise en route](docs/setup.md)
-- [Guide pour les agents (CLAUDE.md)](CLAUDE.md)
-- [Références visuelles](docs/references/)
+- [Technical decisions](docs/decisions/README.md)
+- [Roadmap](docs/roadmap.md)
+- [Getting started](docs/setup.md)
+- [Guide for agents (CLAUDE.md)](CLAUDE.md)
+- [Visual references](docs/references/)

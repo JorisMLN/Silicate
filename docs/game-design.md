@@ -1,155 +1,155 @@
-# Silicate : document de conception
+# Silicate: game design document
 
-Nom de code du projet (provisoire). Jeu solo sous Unreal Engine, développé par une seule personne (pas de designer ni de modeleur 3D : les choix de conception tiennent compte de cette contrainte).
+Project code name (provisional). Single-player game on Unreal Engine, developed by one person (no designer or 3D modeler: design choices take this constraint into account).
 
-Légende : **[Décidé]** = acquis, **[Piste]** = direction privilégiée mais pas tranchée, **[Ouvert]** = à décider.
+Legend: **[Decided]** = settled, **[Lead]** = preferred direction, not settled, **[Open]** = to be decided.
 
 ## 1. Vision
 
-Sur Leris IV, planète relais de communication, on incarne un technicien transhumain, une conscience humaine dans un corps mécanique, sous contrat éternel avec Interstellar Com Corp. Avec son van-atelier, il répare d'immenses radiotélescopes dans un désert de sel. Chaque réparation est un petit puzzle (pas un mini-jeu) qui vulgarise naturellement l'électricité, l'électronique et la mécanique.
+On Leris IV, a communications relay planet, the player is a transhuman technician, a human consciousness in a mechanical body, under an eternal contract with Interstellar Com Corp. With a workshop van, they repair huge radio telescopes in a salt desert. Each repair is a small puzzle (not a minigame) that naturally teaches electricity, electronics and mechanics.
 
-### Piliers
+### Pillars
 
-1. Puzzles de réparation qui enseignent sans en avoir l'air.
-2. Le van comme gameplay à part entière : améliorations, ressources, conduite adaptée au véhicule.
-3. Un planning de pannes à urgence variable, qui remplace la logique de quêtes « FedEx ».
-4. Une ambiance de solitude : un être éternel, minuscule face à des géants d'acier.
+1. Repair puzzles that teach without looking like lessons.
+2. The van as gameplay in its own right: upgrades, resources, driving shaped by the vehicle.
+3. A schedule of faults with varying urgency, replacing "FedEx" quest logic.
+4. A mood of solitude: an eternal being, tiny next to steel giants.
 
-### Boucle de jeu type
+### Typical game loop
 
-Appel radio → préparation (quelles pièces charger ?) → trajet (décisions d'itinéraire, météo, jour/nuit) → diagnostic et réparation (puzzle) → retour, réputation et rentabilité, gestion du stock et des améliorations.
+Radio call → preparation (which parts to load?) → trip (route choices, weather, day/night) → diagnosis and repair (puzzle) → return, reputation and profitability, stock and upgrade management.
 
-## 2. Univers et lore
+## 2. World and lore
 
-Version détaillée : [lore.md](lore.md).
+Detailed version: [lore.md](lore.md) (in French).
 
-- **[Décidé]** Une autre planète, des centaines d'années après le début des voyages interstellaires.
-- **[Décidé]** Leris IV : planète relais de fret et de communication, assez centrale dans la galaxie. Les paraboles servent aux communications spatiales et au trafic de fret.
-- **[Décidé]** Transhumanisme : certains humains choisissent l'immortalité en transférant leur conscience dans une puce, installée dans un corps mécanique. En contrepartie, ils travaillent pour l'éternité (ou presque) au bon fonctionnement des voyages et des communications spatiales.
-- **[Décidé]** Le joueur incarne l'un d'eux : une conscience humaine qui a vécu comme humain, désormais dans un corps de titane, cuivre, laiton, acier et silicium.
-- **[Décidé]** Contrat à durée indéterminée avec Interstellar Com Corp (« la compagnie »). Le joueur est sous-traitant, pas salarié direct : le van lui appartient.
-- Cohérence avec la production : les autres techniciens sont aussi des robots, donc aucun visage humain à modéliser.
+- **[Decided]** Another planet, hundreds of years after interstellar travel began.
+- **[Decided]** Leris IV: a freight and communications relay planet, fairly central in the galaxy. The dishes handle space communications and freight traffic.
+- **[Decided]** Transhumanism: some humans choose immortality by transferring their consciousness to a chip, installed in a mechanical body. In return, they work for eternity (or nearly) to keep space travel and communications running.
+- **[Decided]** The player is one of them: a human consciousness that lived as a human, now in a body of titanium, copper, brass, steel and silicon.
+- **[Decided]** Open-ended contract with Interstellar Com Corp ("the company"). The player is a subcontractor, not a direct employee: the van is theirs.
+- Fits the production constraints: the other technicians are robots too, so there are no human faces to model.
 
-### Questions ouvertes sur le lore
+### Open lore questions
 
-- **[Ouvert]** Que garde ou que perd le joueur de sa vie humaine (souvenirs, émotions) ? Ton global : mélancolique, humoristique, ou les deux ?
-- **[Ouvert]** Le corps du joueur doit-il être entretenu et réparé (puzzle ou ressource) ?
-- **[Ouvert]** Que sont les ennemis dans cet univers (pillards, machines détraquées, faune locale) ?
+- **[Open]** What does the player keep or lose from their human life (memories, emotions)? Overall tone: melancholic, humorous, or both?
+- **[Open]** Does the player's body need maintenance and repair (puzzle or resource)?
+- **[Open]** What are the enemies in this world (raiders, rogue machines, local fauna)?
 
-## 3. Direction artistique
+## 3. Art direction
 
-Référence : une image montrant un petit camion blanc au pied d'une immense parabole orange, sur un sol blanc, avec une file de paraboles jusqu'à l'horizon.
+Reference: an image of a small white truck at the foot of a huge orange dish, on white ground, with a line of dishes stretching to the horizon.
 
-![Image d'inspiration](references/inspiration-paraboles.png)
+![Inspiration image](references/inspiration-paraboles.png)
 
-- **[Décidé]** Palette réduite : orange rouille, bleu profond, blanc éclatant (sol de sel).
-- **[Décidé]** Plans larges : le joueur est toujours minuscule face à l'architecture.
-- **[Décidé]** Paraboles alignées jusqu'à l'horizon. Détails : gyrophare sur un mât, escaliers et échelles métalliques.
-- **[Décidé]** Le gros bloc orange au pied de la parabole est le pied de la parabole (lieu de réparation), pas une cabane.
-- **[Décidé]** Style photoréaliste stylisé. Mise en garde du créateur : la DA seule ne fait pas un bon jeu, le gameplay doit tenir debout par lui-même.
+- **[Decided]** Reduced palette: rust orange, deep blue, glaring white (salt ground).
+- **[Decided]** Wide shots: the player is always tiny compared to the architecture.
+- **[Decided]** Dishes lined up to the horizon. Details: a beacon on a mast, metal stairs and ladders.
+- **[Decided]** The big orange block at the foot of the dish is the dish's base (where repairs happen), not a hut.
+- **[Decided]** Stylized photorealistic look. The creator's warning: art direction alone does not make a good game; the gameplay has to stand on its own.
 
-## 4. Puzzles de réparation
+## 4. Repair puzzles
 
-- **[Décidé]** Les deux approches à la fois : manipulation concrète (fils, fusibles, contacteurs, engrenages) ET déduction logique (multimètre, remonter à la source de la panne).
-- **[Ouvert]** Format précis des puzzles, progression de difficulté, catalogue de pannes. Idée encore très récente.
+- **[Decided]** Both approaches at once: hands-on manipulation (wires, fuses, contactors, gears) AND logical deduction (multimeter, tracing a fault back to its source).
+- **[Open]** Exact puzzle format, difficulty progression, fault catalog. The idea is still very recent.
 
-## 5. Le van
+## 5. The van
 
-### 5.1 Rôle
+### 5.1 Role
 
-- **[Décidé]** Base mobile ET atelier : tout le matériel est dedans.
-- **[Décidé]** Inventaire limité : il faut préparer le chargement selon la panne annoncée.
+- **[Decided]** Mobile base AND workshop: all the equipment is inside.
+- **[Decided]** Limited inventory: the load has to be prepared according to the announced fault.
 
-### 5.2 Ressources
+### 5.2 Resources
 
-- **[Décidé]** Carburant et batterie.
-- **[Décidé]** Consommables (contacteurs, fils, fusibles...) : quand il n'y en a plus, il faut en racheter.
+- **[Decided]** Fuel and battery.
+- **[Decided]** Consumables (contactors, wires, fuses...): when they run out, they must be bought again.
 
-### 5.3 Approvisionnement
+### 5.3 Supply
 
-- **[Décidé]** Un bureau de la compagnie où commander les pièces, avec un délai (vraie gestion de stock : anticiper avant de manquer de fil rouge).
-- **[Décidé]** Le joueur étant sous-traitant, il se fait aussi livrer au bureau de poste de la compagnie ce qu'il achète lui-même (pièces pour le van ou autre).
+- **[Decided]** A company office where parts are ordered, with a lead time (real stock management: plan ahead before running out of red wire).
+- **[Decided]** Since the player is a subcontractor, what they buy themselves (parts for the van or anything else) is also delivered to the company post office.
 
-### 5.4 Améliorations et conduite
+### 5.4 Upgrades and driving
 
-- **[Décidé]** La conduite et la gestion du van forment un gameplay en soi, pas un simple temps de transport.
-- **[Décidé]** Choix d'amélioration : pneus, châssis, renforts, et d'autres pièces. Le joueur conduit ensuite en fonction du van qu'il a construit.
-- Exemple : un van équipé pour le sable et le sel mous passe ces zones très vite et gagne du temps, mais c'est un choix assumé (donc aussi un renoncement ailleurs).
-- Conséquence : deux vans différents mènent à des itinéraires différents pour la même panne.
-- **[Décidé]** Une tourelle est possible et conseillée, mais pas obligatoire.
+- **[Decided]** Driving and managing the van are gameplay in themselves, not just transit time.
+- **[Decided]** Upgrade choices: tires, chassis, reinforcements and other parts. The player then drives according to the van they built.
+- Example: a van fitted for soft sand and salt crosses those areas very fast and saves time, but it is a deliberate choice (and so a sacrifice elsewhere).
+- Consequence: two different vans lead to different routes for the same fault.
+- **[Decided]** A turret is possible and recommended, but not mandatory.
 
-### 5.5 L'IA du van
+### 5.5 The van AI
 
-- **[Décidé]** Le van embarque une IA avec laquelle on converse : un personnage à part entière, compagnie dans la solitude.
-- Elle sert d'interface naturelle : état du van, améliorations conseillées, aide à l'interprétation des indices d'une panne.
-- **[Décidé]** Personnalité : froide et technique au début, puis de plus en plus d'humour. Son humour reste un moyen de donner des indications au joueur.
-- **[Ouvert]** Ce qu'elle peut faire seule, et ses limites (ne pas résoudre les puzzles à la place du joueur). Lien avec le robot du bureau de poste.
+- **[Decided]** The van carries an AI the player talks with: a full character, company in the solitude.
+- It is a natural interface: van status, recommended upgrades, help interpreting a fault's clues.
+- **[Decided]** Personality: cold and technical at first, then more and more humorous. Its humor remains a way to give the player hints.
+- **[Open]** What it can do on its own, and its limits (it must not solve puzzles for the player). Link with the post office robot.
 
-## 6. Trajets
+## 6. Trips
 
-Le trajet est une décision de gestion, pas un simple transport.
+A trip is a management decision, not just transport.
 
-### Facteurs
+### Factors
 
-1. Cycle jour/nuit : visibilité, risque, température, énergie disponible.
-2. État du van : carburant, batterie, usure, améliorations.
-3. Météo : tempêtes (sel, sable, vent) qui ralentissent, bloquent ou imposent un abri.
-4. Itinéraire : plusieurs chemins avec compromis. Exemple : le sable mou est plus court en distance mais bien plus long et contraignant en pratique (enlisement, surconsommation, lenteur).
+1. Day/night cycle: visibility, risk, temperature, available energy.
+2. Van condition: fuel, battery, wear, upgrades.
+3. Weather: storms (salt, sand, wind) that slow down, block or force the player to take shelter.
+4. Route: several paths with trade-offs. Example: soft sand is shorter in distance but much longer and harder in practice (getting stuck, higher consumption, slowness).
 
-### Contraintes de rythme
+### Pacing constraints
 
-- Un trajet ne doit pas durer une heure, mais pas non plus une minute (l'immersion et le charme disparaîtraient).
-- **[Ouvert]** Comment le joueur sent-il qu'un trajet est serré : la conduite change-t-elle vraiment le temps (sable mou, nuit, batterie), ou est-ce un simple chrono ?
+- A trip must not take an hour, but not a minute either (immersion and charm would disappear).
+- **[Open]** How does the player feel that a trip is tight: does driving really change the time (soft sand, night, battery), or is it a simple timer?
 
-## 7. Missions, radio et urgence (cœur anti-FedEx)
+## 7. Missions, radio and urgency (the anti-FedEx core)
 
-Risque principal : les quêtes FedEx (aller en A, prendre un colis, l'amener en B, retourner en A...) sont répétitives. Il faut éviter « je passe ma vie à conduire pour lancer un mini-jeu et revenir ».
+Main risk: FedEx quests (go to A, pick up a parcel, bring it to B, return to A...) are repetitive. Avoid "I spend my life driving to start a minigame and come back".
 
-### Solutions retenues
+### Chosen solutions
 
-- **[Décidé]** Les missions principales arrivent TOUJOURS par la radio, à tout moment (pendant la gestion du van, une autre réparation, ou en route).
-- **[Décidé]** Le bureau de poste donne des quêtes annexes plus légères.
-- **[Décidé]** Le jeu devient de la gestion de planning : plusieurs réparations en cours, et c'est au joueur de décider de l'ordre.
-- **[Décidé]** Échelle d'urgence : de la maintenance tranquille et non urgente, jusqu'à la panne critique (plus rien ne répond dans un secteur, il faut y aller absolument).
-- **[Décidé]** Préparation avant départ : l'ordre de mission est incomplet, un indice radio est à interpréter pour deviner les pièces à charger. Si on se trompe, on perd du temps ou on improvise sur place.
+- **[Decided]** Main missions ALWAYS arrive by radio, at any time (while managing the van, during another repair, or on the road).
+- **[Decided]** The post office gives lighter side quests.
+- **[Decided]** The game becomes schedule management: several repairs in progress, and the player decides the order.
+- **[Decided]** Urgency scale: from quiet, non-urgent maintenance up to the critical fault (nothing answers in a sector anymore, the player has to go).
+- **[Decided]** Preparation before leaving: the work order is incomplete, and a radio clue must be interpreted to guess which parts to load. A wrong guess costs time or forces improvisation on site.
 
-### Délais et conséquences
+### Deadlines and consequences
 
-- **[Décidé]** Compte à rebours calculé par le jeu à partir de la position du joueur. Exemple : 20 minutes de trajet pour 23 minutes accordées, il faut tout lâcher et foncer.
-- **[Décidé]** Arriver en retard n'est jamais un game over : les choses ne sont simplement pas faites à temps.
-- **[Décidé]** Réputation auprès de la compagnie : un échec ou un retard pénalise la rentabilité (salaire, revenus), pas la survie.
-- **[Décidé]** Réactions en cascade : une panne critique peut en entraîner d'autres (parabole voisine qui en dépend), avec un timer.
-- Détails d'implémentation (barèmes, durées exactes) : à décider plus tard.
+- **[Decided]** A countdown computed by the game from the player's position. Example: 20 minutes of travel for 23 minutes allowed, so drop everything and rush.
+- **[Decided]** Arriving late is never game over: things simply do not get done on time.
+- **[Decided]** Reputation with the company: a failure or a delay hurts profitability (pay, income), not survival.
+- **[Decided]** Cascading reactions: a critical fault can trigger others (a neighboring dish that depends on it), with a timer.
+- Implementation details (scales, exact durations): to be decided later.
 
-### Refuser une mission ([Ouvert], deux pistes)
+### Refusing a mission ([Open], two leads)
 
-- « Je ne suis pas disponible » : un autre technicien prend la panne.
-- Bounty hunting : les pannes tombent et c'est le premier technicien qui la prend. Dans les deux cas, pas de pénalité pour une panne laissée parce qu'on en a pris une autre.
-- Question de fond : de vrais dilemmes, ou une liberté sans pénalité ?
+- "I'm not available": another technician takes the fault.
+- Bounty hunting: faults come in and the first technician to grab one gets it. In both cases, no penalty for a fault left aside because another one was taken.
+- Underlying question: real dilemmas, or freedom without penalty?
 
-## 8. Solitude et personnages
+## 8. Solitude and characters
 
-- **[Décidé]** Pas de personnages humains (contrainte de production).
-- **[Piste]** Sentiment de solitude : le bureau de poste est tenu par un robot ; seulement deux ou trois bots comme interlocuteurs.
-- **[Piste]** Les autres techniciens existent mais ne sont jamais vus (distances cataclysmiques). On les perçoit en creux : voix radio, panne déjà réparée, traces de pneus dans le sel, outil oublié.
-- Alternative mise de côté : croiser deux ou trois techniciens au bureau (coûteux : visages, personnages).
-- **[Ouvert]** La voix radio : froide et procédurale, ou plus humaine (silences, grésillements) ?
-- **[Ouvert]** Personnalité des deux ou trois bots (bureau de poste, radio, IA du van) pour porter l'ambiance.
+- **[Decided]** No human characters (production constraint).
+- **[Lead]** Feeling of solitude: the post office is run by a robot; only two or three bots to talk to.
+- **[Lead]** The other technicians exist but are never seen (cataclysmic distances). They are felt through their absence: radio voices, a fault already repaired, tire tracks in the salt, a forgotten tool.
+- Alternative set aside: meeting two or three technicians at the office (costly: faces, characters).
+- **[Open]** The radio voice: cold and procedural, or more human (silences, static)?
+- **[Open]** Personality of the two or three bots (post office, radio, van AI) that carry the mood.
 
-## 9. Zones et dangers
+## 9. Zones and dangers
 
-- **[Décidé]** Zone principale : le désert de sel, entouré de contreforts, voire de montagnes. C'est là que se trouvent les paraboles.
-- **[Décidé]** Les contreforts et montagnes abritent des dangers, dont des ennemis.
-- **[Décidé]** Zone de base : environ 99 % sûre. Hors du désert : environ 90 % de chances d'avoir des ennuis. Cela donne du poids aux appels « hors désert » (ex. le relais 424) et à la préparation du van.
-- **[Ouvert]** Types d'ennemis (créatures, drones, machines, pillards) et rôle exact de la tourelle.
-- **[Ouvert]** Nature des dangers hors du désert : combats, pièges naturels, pannes du van ?
-- Point d'attention : les ennemis changent le ton du jeu (solitude contemplative contre menace). À doser : dangers rares et marquants plutôt que combats constants.
+- **[Decided]** Main zone: the salt desert, surrounded by foothills, even mountains. This is where the dishes are.
+- **[Decided]** The foothills and mountains hold dangers, including enemies.
+- **[Decided]** Home zone: about 99% safe. Outside the desert: about 90% chance of trouble. This gives weight to "outside the desert" calls (e.g. relay 424) and to preparing the van.
+- **[Open]** Enemy types (creatures, drones, machines, raiders) and the exact role of the turret.
+- **[Open]** Nature of the dangers outside the desert: fights, natural traps, van breakdowns?
+- Point of attention: enemies change the tone of the game (contemplative solitude versus threat). Keep them in check: rare, memorable dangers rather than constant fights.
 
-## 10. Questions ouvertes transverses
+## 10. Cross-cutting open questions
 
-1. Quel équilibre entre préparation/déduction avant le départ et gestion/survie pendant la route ?
-2. Comment varier les missions pour que chaque panne ait une raison d'être unique ?
-3. Qu'est-ce qui déclenche concrètement une cascade, et comment la rendre lisible pour le joueur ?
-4. Que se passe-t-il quand plusieurs urgences tombent en même temps ?
-5. Y a-t-il une progression (secteur limité au début, puis extension de la carte) ?
-6. Quel périmètre de prototype minimal pour valider la boucle (une parabole, un van, un trajet, un puzzle) ?
+1. What balance between preparation/deduction before leaving and management/survival on the road?
+2. How to vary missions so that each fault has a unique reason to exist?
+3. What concretely triggers a cascade, and how to make it readable for the player?
+4. What happens when several emergencies hit at once?
+5. Is there a progression (limited sector at first, then the map expands)?
+6. What minimal prototype scope validates the loop (one dish, one van, one trip, one puzzle)?

@@ -1,22 +1,22 @@
-# Feuille de route
+# Roadmap
 
-Jalons proposés. Chaque jalon se découpe en PR courtes, un système à la fois.
+Proposed milestones. Each milestone breaks down into short PRs, one system at a time.
 
-## J0 : initialisation (fait)
+## M0: setup (done)
 
-Documents de conception et de lore, architecture, conventions, squelette Unreal compilable, Git LFS.
+Design and lore documents, architecture, conventions, buildable Unreal skeleton, Git LFS, local agentic tooling (scripts, Claude Code settings, skills and subagents).
 
-## J1 : prototype de la boucle
+## M1: loop prototype
 
-But : valider la boucle complète avec le minimum (GDD §10, question 6). Tout est provisoire : formes simples, pas d'art final.
+Goal: validate the full loop with the minimum (GDD §10, question 6). Everything is temporary: simple shapes, no final art.
 
-1. **Monde** : horloge et jour/nuit (`UWorldClockSubsystem`), une carte de test plate en sel avec une zone de sel mou.
-2. **Van** : `AVanPawn` conduisible, carburant et batterie, chargement simple.
-3. **Réparation** : `FCircuitModel` avec ses tests, une panne (fusible grillé derrière un contacteur), multimètre minimal.
-4. **Trajets** : deux itinéraires (court par le sel mou, long par le sel dur), `FRouteEstimator` avec ses tests.
-5. **Missions** : une annonce radio avec indice, un délai calculé, résultat à temps ou en retard.
-6. **Boucle** : bureau → chargement → trajet → réparation → retour, jouable de bout en bout.
+1. **World**: clock and day/night (`UWorldClockSubsystem`), a flat salt test map with a soft salt area.
+2. **Van**: drivable `AVanPawn`, fuel and battery, simple cargo.
+3. **Repair**: `FCircuitModel` with its tests, one fault (blown fuse behind a contactor), minimal multimeter.
+4. **Travel**: two routes (short through soft salt, long through hard salt), `FRouteEstimator` with its tests.
+5. **Missions**: one radio announcement with a clue, a computed deadline, an on-time or late result.
+6. **Loop**: office → loading → trip → repair → return, playable end to end.
 
-## J2 et après (à préciser)
+## M2 and beyond (to be refined)
 
-Planning de plusieurs missions et cascades, économie et réputation, améliorations du van, IA de bord, météo, mécanique, art.
+Scheduling several missions and cascades, economy and reputation, van upgrades, onboard AI, weather, mechanics, art.

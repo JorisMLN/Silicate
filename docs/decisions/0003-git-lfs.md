@@ -1,18 +1,18 @@
-# 0003 : assets binaires dans Git LFS
+# 0003: binary assets in Git LFS
 
-**Statut :** accepté, décembre 2026.
+**Status:** accepted, December 2026.
 
-## Contexte
+## Context
 
-Les assets Unreal (`.uasset`, `.umap`) et les sources d'art (FBX, sons, textures) sont lourds et binaires. Dans Git classique, chaque version s'accumule dans l'historique pour toujours.
+Unreal assets (`.uasset`, `.umap`) and art sources (FBX, sounds, textures) are heavy and binary. In plain Git, every version accumulates in the history forever.
 
-## Décision
+## Decision
 
-- Les types binaires sont suivis par **Git LFS** (liste dans `.gitattributes`).
-- `.uasset` et `.umap` sont marqués `lockable` : verrouiller une carte avant un long travail dessus (`git lfs lock`).
-- Les images de `docs/` restent hors LFS pour rester visibles directement sur GitHub.
+- Binary types are tracked by **Git LFS** (list in `.gitattributes`).
+- `.uasset` and `.umap` are marked `lockable`: lock a map before working on it for a long time (`git lfs lock`).
+- Images in `docs/` stay out of LFS so they remain visible directly on GitHub.
 
-## Conséquences
+## Consequences
 
-- Installer Git LFS sur chaque machine : `git lfs install` (une fois).
-- Le stockage LFS gratuit de GitHub est limité (de l'ordre de 1 Go de stockage et de bande passante par mois au moment de la décision). Surveiller l'usage dans les réglages GitHub ; prévoir un pack de données ou un autre hébergement quand le contenu grossira.
+- Install Git LFS on each machine: `git lfs install` (once).
+- GitHub's free LFS storage is limited (around 1 GB of storage and bandwidth per month at the time of the decision). Watch the usage in the GitHub settings; plan a data pack or another host when the content grows.
