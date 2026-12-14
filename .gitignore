@@ -44,3 +44,9 @@ Plugins/**/Intermediate/
 # Système
 .DS_Store
 Thumbs.db
+
+# Rider / Visual Studio (fichiers générés)
+*.code-workspace
+
+# Claude Code : réglages locaux
+.claude/settings.local.json
