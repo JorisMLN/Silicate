@@ -21,6 +21,8 @@ Appel radio → préparation (quelles pièces charger ?) → trajet (décisions 
 
 ## 2. Univers et lore
 
+Version détaillée : [lore.md](lore.md).
+
 - **[Décidé]** Une autre planète, des centaines d'années après le début des voyages interstellaires.
 - **[Décidé]** Leris IV : planète relais de fret et de communication, assez centrale dans la galaxie. Les paraboles servent aux communications spatiales et au trafic de fret.
 - **[Décidé]** Transhumanisme : certains humains choisissent l'immortalité en transférant leur conscience dans une puce, installée dans un corps mécanique. En contrepartie, ils travaillent pour l'éternité (ou presque) au bon fonctionnement des voyages et des communications spatiales.
