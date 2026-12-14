@@ -11,14 +11,13 @@ Des centaines d'années après le départ de l'humanité vers les étoiles, sur 
 ## 2. L'humanité interstellaire
 
 - **[Décidé]** L'histoire se passe des centaines d'années après que l'humanité a commencé à parcourir les étoiles.
-- **[Décidé]** Les voyages et les communications spatiales sont devenus vitaux : ils relient les mondes habités entre eux. Leur bon fonctionnement demande un entretien permanent, sur des planètes que personne ne veut habiter.
+- **[Décidé]** Les voyages et les communications spatiales relient les mondes entre eux, et leur bon fonctionnement demande un entretien permanent.
 
 ## 3. Leris IV
 
 - **[Décidé]** Une autre planète que la Terre, relais de fret et de communication, assez centrale dans la galaxie.
 - **[Décidé]** Ses immenses radiotélescopes (les paraboles) servent aux communications spatiales et au trafic de fret.
 - **[Décidé]** Les paraboles se dressent dans un désert de sel, entouré de contreforts et de montagnes.
-- Un monde de travail, pas un monde de vie : on y croise des machines, pas des foules.
 
 ## 4. Le transfert de conscience
 
@@ -41,8 +40,8 @@ Des centaines d'années après le départ de l'humanité vers les étoiles, sur 
 ## 7. Le technicien (le personnage joué)
 
 - **[Décidé]** Une conscience humaine qui a vécu une vie d'humain avant le transfert.
-- **[Décidé]** Son corps est fait de titane, de cuivre, de laiton, d'acier et de silicium. Le silicium (la puce) est ce qui porte la conscience, et c'est ce qui donne son nom provisoire au jeu.
-- **[Décidé]** Sous contrat à durée indéterminée avec Interstellar Com Corp, seul technicien visible dans son secteur.
+- **[Décidé]** Son corps est fait de titane, de cuivre, de laiton, d'acier et de silicium. La puce de silicium porte sa conscience (d'où le nom de code du projet).
+- **[Décidé]** Sous contrat à durée indéterminée avec Interstellar Com Corp.
 - **[Décidé]** Il vit et travaille avec son van-atelier, et son IA de bord est sa principale compagnie.
 
 ## 8. Questions ouvertes
