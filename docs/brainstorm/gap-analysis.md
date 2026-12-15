@@ -23,7 +23,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 10. **Supply details** (GDD 5.3): lead times, ordering, delivery by the landing pad were touched ([places.md](places.md)) but not the rules.
 11. **Save system**: *(now in [save.md](save.md).)* Still open: limits on manual saves, saving mid-repair, quit behaviour.
 12. **World structure**: one large map or separate zones (asked in [work-blocks.md](work-blocks.md)), not answered.
-13. **Interface**: diegetic or HUD, what the player sees of fuel, battery, signal, time.
+13. **Interface**: *(now in [interface.md](interface.md).)* Still open: diegetic or HUD for signal, time and the van screens.
 14. **Audio**: only lo-fi and ambient pads for the desert; nothing for the mountains, the van or the radio.
 15. **Look of the character, level of realism, scale of the art production** (stylized versus photorealistic): still open.
 16. **Enemy types and the turret's exact role** (GDD 9, **[Open]**): partly answered (fauna, archaic civilisation, auto turret, heavier weapon) but no combat model: does the player fight on foot at all?
