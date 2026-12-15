@@ -16,3 +16,12 @@ Source: summary of an unverified transcript, to confirm with Jo.
 - The office contact is **chatty but not too much**, and the **player can trigger** the conversation.
 - **Names are private** among these transhumans (people who outlived their loved ones; medieval Japan as a reference). A name is **earned through the relationship**, with a scene at that moment. This matches the AI naming arc in [van-ai.md](van-ai.md) and the nameless player in [character.md](character.md).
 - Bosses are called by **title**. The **van mechanic can become a friend**; the **body doctor may stay cold**. Remote technicians use **radio nicknames** among themselves.
+
+## Narration, difficulty, endings (second-hand summary, **[Lead]**)
+
+Source: summary of an unverified transcript, to confirm with Jo.
+
+- **Narration**: still undefined, but **slow and contemplative**: a person almost **in exile from their own life**.
+- **No difficulty levels**: only the player's own choices (see [progression.md](progression.md)).
+- **Early-game pacing**: deferred to development.
+- **Endings and long-term goals**: Jo has ideas, but **very long-term**; not recorded yet.
