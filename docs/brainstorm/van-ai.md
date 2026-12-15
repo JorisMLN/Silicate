@@ -21,7 +21,8 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
   1. **Time spent together.** The more time, the better the bond, whatever the choices. Jo's reference: Johnny Silverhand in V's head in Cyberpunk 2077, where even opposite choices end up creating a mutual affection just from having lived together.
   2. **Dialogue choices** with the AI.
   3. **How the player treats the van.** The AI lives in the van, so the van is somewhat its body: taking care of it and not damaging it needlessly counts as a relationship factor.
-- **[Open]** How the van treatment is measured and verified (Jo does not know yet), for example wear, collisions, reckless driving, neglected maintenance. Weights between the three factors, and whether the level is shown or hidden. Suggestion: store it as a hidden score and keep the weights in `Data/`, so they can be tuned without code.
+- **[Decided]** The friendship level is **hidden**: never shown to the player (no gauge, no number). It must not become a way to steer choices: the player plays the way they want, and it has consequences on their run and on their relationship with the AI. Jo's reference: Cyberpunk 2077, where you never really know what level of relationship you are at. In real life nobody has a gauge over their head; replies can hint at it, but people often hide it too (Jo's word: *tatemae*, a polite professional reserve).
+- **[Open]** How the van treatment is measured and verified (Jo does not know yet), for example wear, collisions, reckless driving, neglected maintenance. Weights between the three factors. Suggestion: keep the weights in `Data/`, so they can be tuned without code.
 - Side note: the player character has no name, only a serial number ([character.md](character.md)), while the AI ends up with a first name.
 
 ## Control over the van
@@ -45,3 +46,10 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Lead]** If the player manages to get into the van, the AI goes on autopilot to the **office**, and the player **cannot die while inside** the van until they arrive and are repaired.
 - This does not contradict the rule that real death is a game over ([character.md](character.md)): it is a rescue chance, earned by reaching the van.
 - **[Open]** Whether the downed state has a time limit outside the van (as in Guild Wars 2), what the repair at the office costs, and what happens when the van is destroyed or too far (see [van.md](van.md)).
+
+## Emotional intelligence of the AI
+
+- **[Decided]** Beyond calculation, the AI is also meant to bring **relational and emotional intelligence** to the game (Jo: an "intelligence guarantee").
+- **[Decided]** It shows **restraint** at the start: cold and technical, partly because of that reserve (see the *tatemae* idea above).
+- **[Lead]** It also restrains itself from becoming too aggressive if the relationship goes badly. Becoming too aggressive could be negative for the game.
+- **[Open]** What a bad relationship looks like in practice (colder, shorter answers, less help, sarcasm?), whether it can be repaired, and the line the AI never crosses (it never sabotages the player, never refuses essential help?). Not discussed yet.
