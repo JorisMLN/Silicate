@@ -14,6 +14,7 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [van-ai.md](van-ai.md) | Van AI: personality, control over the van, autopilot role swap, downed state |
 | [day-night-and-rest.md](day-night-and-rest.md) | Day, night, 1h30/1h cycle, rest in the van bunk |
 | [gap-analysis.md](gap-analysis.md) | What the brainstorm has not covered, and contradictions with the GDD and lore |
+| [repairs.md](repairs.md) | Three phases of a repair, action sequences, modes, skills, job board |
 | [missions-and-money.md](missions-and-money.md) | Subcontractor model, job choice, everything costs money |
 | [network.md](network.md) | Signal bars, mast beacon, coverage by zone, calling for help |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |

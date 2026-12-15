@@ -1,5 +1,7 @@
 # Gap analysis: brainstorm versus GDD and lore
 
+> Update 2026-12-15, later: repair flow and job board were then discussed, see [repairs.md](repairs.md). That partly fills gap 1 and gap 2 below, and proposes a way out of contradiction 1 (job board instead of radio), but opens a new tension about teaching (see the end of repairs.md).
+
 Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) and [lore.md](../lore.md), compare with all the brainstorm notes ([index](README.md)), and list what was never discussed and what contradicts. This is Claude's analysis, not a decision. Nothing in the GDD or the lore has been edited.
 
 ## 1. Never discussed (GDD and lore topics with no brainstorm note)
