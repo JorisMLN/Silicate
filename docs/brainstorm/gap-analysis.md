@@ -13,7 +13,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 **Core of the game**
 1. **Repair puzzles** (GDD 4, pillar 1): puzzle format, difficulty progression, fault catalog. The teaching plan was dropped (section 0). Only the first-person manipulation was touched. This is the biggest gap: it is the heart of the game and the first block to prototype ([work-blocks.md](work-blocks.md)).
 2. **Urgency scale, deadlines, cascades, several emergencies at once** (GDD 7 and question 10): not revisited. The brainstorm only touched job choice ([missions.md](missions.md)).
-3. **Reputation and income** (GDD 7, lore 6): only "everything costs money" was said, not how reputation works.
+3. **Reputation and income** (GDD 7, lore 6): *(partly covered in [reputation.md](reputation.md): expertise levels and what reputation unlocks.)* Still open: how reputation moves up and down, and income amounts.
 4. **Progression** (GDD question 5): *(partly answered in [progression.md](progression.md): no closed zones, no levels, gear is the progression, warnings instead of bans.)* Still open: how the game measures "too dangerous", what unlocks over time, and whether the map grows.
 5. **Minimal prototype scope** (GDD question 6, [roadmap.md](../roadmap.md)): the roadmap has not been updated with the first-person choice.
 6. **Weather** (GDD 6): salt and sand storms were never discussed beyond wind gusts at sunrise and sunset. Storms that slow, block or force shelter are not covered.
