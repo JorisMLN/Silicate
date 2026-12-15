@@ -24,9 +24,12 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 
 ## Death
 
-- **[Lead]** The character can **die for good**. The chip holding their consciousness is in their head. If the body is damaged too much, or runs out of the energy it needs, they fall and that is the end.
+- **[Decided]** The character can **die for good** (stated as a leaning, then confirmed with the game-over rule below). The chip holding their consciousness is in their head. If the body is damaged too much, or runs out of the energy it needs, they fall and that is the end.
 - **[Lead]** Immortality means **no ageing**, not invulnerability. They can take the same lethal damage as a normal human.
-- **[Open]** What "dying for good" means in play: game over, reload the last save, or something else. Careful: the van is **not** a game over (see [van.md](van.md)), so the contrast must be intended: losing the tool is survivable, losing the body is not. To settle with Jo before any implementation.
+- **[Decided]** When the character really dies, it is a **game over**: the player reloads a save, **any save they choose, or the last one**.
+- **[Decided]** **No mind backup and no respawn in a new body.** Jo's reason: it would make death harmless and the player could "jump into the pile" and finish a repair while ten enemies smash them. Danger must stay real. (The van, in contrast, is not a game over, see [van.md](van.md): losing the tool is survivable, losing the body is not.)
+- **[Lead]** The player can come across the "corpses" of other technician robots, to show the danger. Fits the lead that other technicians are felt but never seen alive (GDD 8).
+- **[Lead]** Customization (below) makes the character stronger and more important, but never immortal.
 - **[Open]** How damage is shown and measured (energy, body integrity, per limb?). Links with the open lore question on body maintenance (lore bible 8.3).
 
 ## Body customization
