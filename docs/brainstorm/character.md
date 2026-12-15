@@ -21,3 +21,7 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Decided]** The player character has **no name**, so the player can project themselves. References Jo gave: V in Cyberpunk 2077 (the name carries little meaning, everyone says "V"), and Tav in Baldur's Gate 3 (players rename them to their own pseudonym quickly).
 - **[Decided]** They have a **worker serial number** (matricule). It is used when they are addressed in communications: by the office, by other technicians, by the radio.
 - **[Open]** Format of the serial number, and whether the player can see or edit it. Whether anyone ever uses a nickname.
+
+## Memory
+
+See [memory-and-identity.md](memory-and-identity.md).
