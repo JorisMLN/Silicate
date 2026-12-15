@@ -16,7 +16,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 3. **Reputation and income** (GDD 7, lore 6): *(partly covered in [reputation.md](reputation.md): expertise levels and what reputation unlocks.)* Still open: how reputation moves up and down, and income amounts.
 4. **Progression** (GDD question 5): *(partly answered in [progression.md](progression.md): no closed zones, no levels, gear is the progression, warnings instead of bans.)* Still open: how the game measures "too dangerous", what unlocks over time, and whether the map grows.
 5. **Minimal prototype scope** (GDD question 6, [roadmap.md](../roadmap.md)): the roadmap has not been updated with the first-person choice.
-6. **Weather** (GDD 6): salt and sand storms were never discussed beyond wind gusts at sunrise and sunset. Storms that slow, block or force shelter are not covered.
+6. **Weather** (GDD 6): *(storms now covered in [storms.md](storms.md): cyclic night event.)* Still not discussed: other weather (dust, fog, rain), and effects on driving outside storms.
 7. **Trip feel** (GDD 6, **[Open]**): whether driving really changes the time or is a timer. Related to the huge-but-shrinking desert.
 8. **Radio voice** (GDD 8, **[Open]**) and **personalities of the bots** (office contact, mechanic, body doctor): only a few traits so far.
 9. **Overall tone** (lore 8.2, **[Ouvert]**): melancholic or melancholic-plus-humor. The AI humor and the lavender lean to the second, but it was never said.

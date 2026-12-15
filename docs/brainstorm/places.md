@@ -19,6 +19,7 @@ Source: summary of an unverified transcript, to confirm with Jo.
 - **Desert**: it feels **huge** with the slow starting van and **shrinks as the van improves**. Long empty straights with small **landmarks** (lines of dishes, "dish 7 broken"). Varied points of interest. White ground with beige, humid patches, company installations, and some **ruins and wrecks**.
 - **Mountains**: rock, and a sparse forest like **European foothills**, not a jungle. Careful driving on **tracks**, risky **off-road**. **Alive** (fauna, flora) yet hostile: ravines, **falling trees**, an **archaic civilisation** with **totems and stone piles**. **Mini bunkers** as mission targets.
 - **Warning** ([progression.md](progression.md), **[Decided]**): when the player goes deep into the mountains with gear that is too weak for them, a warning advises them to turn back, by radio or a windscreen sign. It is only advice. **No warning in the desert.**
+- **Storms**: shelter depends on terrain (lee side of a mountain is less affected; valley and salt desert are catastrophic): see [storms.md](storms.md).
 - Day and night: see [day-night-and-rest.md](day-night-and-rest.md).
 
 ## Dangers in the mountains

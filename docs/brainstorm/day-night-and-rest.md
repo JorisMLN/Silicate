@@ -15,6 +15,8 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Lead]** The player can still drive and work at night.
 - Tension to settle: GDD section 6 lists visibility as a night factor, but the night is bright (see [gap-analysis.md](gap-analysis.md)).
 
+- **[Decided]** Some nights have a **cataclysmic storm** every 8 to 15 days: see [storms.md](storms.md).
+
 ## Cycle length
 
 - **[Lead]** About **1h30 of day** and about **1h of night** (real time). Lore reason: a **binary star system**.

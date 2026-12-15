@@ -27,6 +27,8 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - If the van was destroyed, the player has to **buy a van again** (see [van.md](van.md)).
 - **[Open]** The price and the speed of the truck, whether it can follow the player on foot (the ping is the van's), what limits where it can go (mountains, ravines, soft salt), and what happens to the cargo.
 
+- **[Decided]** During a **storm**, the network goes down completely ([storms.md](storms.md)).
+
 ## Mountain hazards (added in this discussion)
 
 - **[Lead]** Besides enemies: the van can **fall into a ravine** (driving matters more), and there are **rockfalls**, on top of fauna, flora and the archaic species ([places.md](places.md)).
