@@ -35,5 +35,5 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 ## Other uses of communication
 
 - **[Open]** Jo has no vision yet of what else comms are for in gameplay.
-- **[Open]** Missions now come mostly from a **board**, and only critical ones are broadcast by radio ([missions.md](missions.md)). With no signal in the mountains: does the board still update, and are critical broadcasts missed? This also touches the deadline countdown and reports to the office.
+- **[Open]** Missions now come mostly from a **tablet**, and only critical ones are broadcast by radio ([missions.md](missions.md)). With no signal in the mountains: does the tablet still update, and are critical broadcasts missed? This also touches the deadline countdown and reports to the office.
 - **[Open]** The van AI could warn about weak signal, or suggest turning back ([van-ai.md](van-ai.md)). Not discussed.
