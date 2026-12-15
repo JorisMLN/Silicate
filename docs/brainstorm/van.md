@@ -23,6 +23,13 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 - **[Decided]** A mechanic NPC (robot) (confirmed by Jo) at the office customizes van parts: resistance, speed, off-road ability.
 - **[Open]** Exact role of the turret (automatic only, or also manual), ammunition, link with the van AI.
 
+## Tow hitch and trailer
+
+- **[Lead]** The van could have a **tow hitch** to pull a trailer and bring things back. Jo says the exact purpose is still vague ("I don't know yet how or why").
+- **[Lead]** Idea 1: in the mountains the player finds the wreck of another technician's van (see the corpses of technicians in [character.md](character.md)). They can tow it back to the office, out of solidarity, to mourn, or for other reasons.
+- **[Lead]** Idea 2: if the player finds a trailer, they can hitch it to the van and fill it with salvage. Then a "haul run" back to the office, bringing many things that could be useful there.
+- **[Open]** Where the trailer comes from (bought, found, mission reward), what is gained from a towed wreck or a haul (money, parts, reputation, story), what the trailer does to driving (weight, slower, harder on soft salt, risk), what it does to the trip time, and whether the autopilot can tow (see [van-ai.md](van-ai.md)).
+
 ## Onboard AI
 
 See [van-ai.md](van-ai.md).
