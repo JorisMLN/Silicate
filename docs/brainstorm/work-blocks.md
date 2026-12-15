@@ -25,7 +25,7 @@ Each block should be buildable and testable alone.
 
 **C. Story and content** (no code, can run in parallel)
 16. Tone, memories, personalities of the 2 or 3 robots (office, radio, mechanic), radio voice.
-17. Teaching plan: which electricity, electronics and mechanics notions, in which order, with which fault each.
+17. ~~Teaching plan~~ **Dropped**: the game is not educational (see [gap-analysis.md](gap-analysis.md)). Replaced by: list of fault types and their repair action sequences.
 18. Fault texts and radio clues.
 19. Whether there is a background storyline or only an atmosphere.
 

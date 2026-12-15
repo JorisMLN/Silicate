@@ -46,7 +46,5 @@ Jo's naming: these are called **missions**. A repair is the main kind of mission
 
 ## Tensions to settle (Claude's remarks)
 
-- **Teaching.** GDD 1 and 4 say each repair is a **puzzle, not a minigame**, that teaches electricity, electronics and mechanics, with **logical deduction** (multimeter, tracing a fault). A diagnostic **without failure** and repairs made of **quick-time events** teach little by themselves. Jo says this missing teaching is an **oversight to fix, not a change of the pillar**. How is still **[Open]**.
-- **[Lead]** A way out, proposed to Jo by the coordinator and received with "a very good idea" (to confirm the exact content): the diagnostic stays **failure-free**, but the **gauges and the multimeter give readings to interpret**; the **AI or a reference sheet explains the principle** (for example Ohm's law); **good deduction saves time**, without ever blocking the player.
 - **GDD edits.** The tablet and the radio broadcast of critical missions change GDD 7; the GDD is edited only in a separate PR.
-- **Deduction.** The multimeter and circuit tracing (GDD 4, [architecture/repair.md](../architecture/repair.md) `FCircuitModel`) are not in this flow. Decide whether the circuit model still drives the faults behind the events.
+- **Deduction.** The multimeter and circuit tracing (GDD 4, [architecture/repair.md](../architecture/repair.md) `FCircuitModel`) are not in this flow. Decide whether the circuit model still drives the faults behind the events (as a way to make faults coherent, not to teach).

@@ -1,13 +1,17 @@
 # Gap analysis: brainstorm versus GDD and lore
 
-> Update 2026-12-15, later: repair flow and job tablet were then discussed, see [missions.md](missions.md). That partly fills gap 1 and gap 2 below, and proposes a way out of contradiction 1 (job tablet instead of radio), but opens a new tension about teaching (see the end of missions.md).
+> Update 2026-12-15, later: repair flow and job tablet were then discussed, see [missions.md](missions.md). That partly fills gap 1 and gap 2 below, and proposes a way out of contradiction 1 (job tablet instead of radio), and drops the teaching pillar (see section 0).
 
 Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) and [lore.md](../lore.md), compare with all the brainstorm notes ([index](README.md)), and list what was never discussed and what contradicts. This is Claude's analysis, not a decision. Nothing in the GDD or the lore has been edited.
+
+## 0. Decision that changes the GDD
+
+- **[Decided]** **The game is not educational.** Jo (2026-12-15 call): the goal is not to learn something; there is **no teaching in the missions note** and no teaching plan. This **drops the GDD pillar 1** ("repair puzzles that teach without looking like lessons", also in the vision, section 4 and the lore summary line about popularizing electricity, electronics and mechanics). The GDD, the README and the architecture sheet [repair.md](../architecture/repair.md) have **not been edited yet**: they should be, in a separate PR, once Jo says so. Repairs stay believable and satisfying, but there is no learning objective.
 
 ## 1. Never discussed (GDD and lore topics with no brainstorm note)
 
 **Core of the game**
-1. **Repair puzzles** (GDD 4, pillar 1): puzzle format, difficulty progression, fault catalog, and the teaching plan (which notions in which order). Only the first-person manipulation was touched. This is the biggest gap: it is the heart of the game and the first block to prototype ([work-blocks.md](work-blocks.md)).
+1. **Repair puzzles** (GDD 4, pillar 1): puzzle format, difficulty progression, fault catalog. The teaching plan was dropped (section 0). Only the first-person manipulation was touched. This is the biggest gap: it is the heart of the game and the first block to prototype ([work-blocks.md](work-blocks.md)).
 2. **Urgency scale, deadlines, cascades, several emergencies at once** (GDD 7 and question 10): not revisited. The brainstorm only touched job choice ([missions.md](missions.md)).
 3. **Reputation and income** (GDD 7, lore 6): only "everything costs money" was said, not how reputation works.
 4. **Progression** (GDD question 5): does the map expand, what unlocks and when. The desert "shrinking as the van improves" is the only hint.
@@ -51,6 +55,6 @@ The systems in [architecture/README.md](../architecture/README.md) do not cover 
 
 ## 4. Suggested next steps (for Jo to choose)
 
-1. Settle the repair puzzle format and teaching plan (item 1), since everything else only serves it.
+1. Settle the repair puzzle format (item 1), since everything else only serves it.
 2. Decide the rules for missions versus signal versus choice (tension 1).
 3. Confirm the second-hand points (day/night, rest, loadouts, onboarding, names, desert feel), then move confirmed points into the GDD in a separate PR.
