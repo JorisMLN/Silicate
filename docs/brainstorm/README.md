@@ -22,6 +22,7 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [save.md](save.md) | Manual save, autosave triggers, 10 rolling autosaves |
 | [interface.md](interface.md) | Minimal contextual HUD, minimap, reticle, gauges hidden when fine |
 | [audio.md](audio.md) | Floating music blended with sound design, rare memorable themes, van and radio sounds |
+| [coop-addon.md](coop-addon.md) | Future idea, not V1: co-op add-on for the endgame |
 | [network.md](network.md) | Signal bars, mast beacon, coverage by zone, calling for help |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
 | [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
