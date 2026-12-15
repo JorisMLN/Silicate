@@ -23,6 +23,12 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 - **[Decided]** A mechanic NPC (robot) (confirmed by Jo) at the office customizes van parts: resistance, speed, off-road ability.
 - **[Open]** Exact role of the turret (automatic only, or also manual), ammunition, link with the van AI.
 
+## Cost of losing the van
+
+- **[Decided]** The player owns their van (subcontractor, see [missions-and-money.md](missions-and-money.md)). If it is destroyed, they must **buy a van again**.
+- **[Decided]** A tow truck rescue is paid on return, on top of everything else (details in [network.md](network.md)).
+- **[Open]** Price of a new van, whether upgrades and cargo are lost, and what the player starts again with.
+
 ## Rescue call and signal
 
 The rescue call depends on the communication signal: see [network.md](network.md).

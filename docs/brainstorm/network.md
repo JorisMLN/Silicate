@@ -17,7 +17,15 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Lead]** The main use Jo has in mind: **calling the office for help**. Example: the van is wrecked, but the player is in no immediate danger. With signal, they tell the office "I smashed my van, send someone". Who comes: likely the **mechanic, as a tow truck**, to pick up the player and the van, or only the player, depending on the case.
 - **[Lead]** Without signal (deep in the mountains) this is much harder, much longer, or **impossible**.
 - Consistent with [van.md](van.md): the rescue is possible but **very costly**, and it must never feel normal to wreck the work tool.
-- **[Open]** Cost, delay (a trip for the tow truck), whether the van is recovered or lost, what happens to the cargo, and whether the tow truck can come into the mountains at all.
+### The tow truck is a physical vehicle
+
+- **[Decided]** Everything costs **money and time** (Jo: "both"): the call is not free and not instant.
+- **[Decided]** The tow truck **physically leaves the office** and drives to the player. It is not something that pops out of the sky. Even if it is boosted and fast in the desert, it takes time.
+- **[Lead]** The player has an **indicator of the distance** between themselves and the tow truck.
+- **[Lead]** The truck **tracks the ping of the van** (that is what it follows) and heads there. It also has a **detection radius** around itself: if the player later loses the signal but manages to get close to the truck, the truck **stops** for them instead of rushing blindly to a point.
+- **[Decided]** Once brought back, the player **pays the fees** of the tow truck.
+- If the van was destroyed, the player has to **buy a van again** (see [van.md](van.md)).
+- **[Open]** The price and the speed of the truck, whether it can follow the player on foot (the ping is the van's), what limits where it can go (mountains, ravines, soft salt), and what happens to the cargo.
 
 ## Mountain hazards (added in this discussion)
 

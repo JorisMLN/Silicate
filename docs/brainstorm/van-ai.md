@@ -40,6 +40,11 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Open]** Whether autopilot has risks (it picks a poorer route than the player would, it can get stuck, it stops for danger), and whether it is free from the start or unlocked later.
 - **[Open]** The limit set in the GDD stays: the AI must not solve the repair puzzles for the player.
 
+## If the van is destroyed
+
+- **[Lead]** If the van explodes (or ends in a ditch) and the player **survives**, the AI is not lost: the player carries on them a kind of **host box**, a case in their equipment that they cannot remove, and the AI loads into it. If the player does not survive, it is simply a game over and a save reload.
+- **[Open]** What the AI can do from the host box (talk only? limited help?), how it reacts to the loss of the van, which is somewhat its body (see the friendship factors above), and what happens to it when a new van is bought.
+
 ## Downed state and the van as a lifeline
 
 - **[Lead]** Inspired by Guild Wars 2: between "standing" and "dead" there is a **downed state**. Here: if the player is badly damaged, they do not crawl but move hunched and limping, very slowly.
