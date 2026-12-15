@@ -30,7 +30,7 @@ Goal: have a machine, an engine project and tools that let Jo and the agents wor
 - Buy an SSD: 1 TB recommended, 512 GB at minimum
   - The current SSD is nearly full, and the hard disk is used only for backups
   - Machine for reference: RTX 2070 class graphics card, 32 GB of RAM
-- Connect the official Epic Unreal MCP server to Claude Code, so agents can act in the Unreal editor (being prepared in another thread)
+- ✅ ~~Connect the official Epic Unreal MCP server to Claude Code, so agents can act in the Unreal editor~~ (done and verified on Jo's PC: unreal-mcp connected to the editor, `list_toolsets` returned about 100 toolsets, Epic's plugin installed)
 - ✅ ~~Check the Shader Model 6 setting that the editor asked for (needed for virtual shadow maps and the photorealistic look), on Jo's machine~~ (done, confirmed by Jo)
 
 Exit criterion: the SSD is in place, the Unreal MCP server is connected and working, and the editor opens the project with the right settings.
