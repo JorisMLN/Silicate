@@ -94,7 +94,7 @@ No proof of concept, no pre-validation: this is real development, and every piec
   - Free content on Fab: search for a **van or small truck**, metal props, ladders, antennas and sound effects (wind, engine)
   - Epic's own templates: a **first-person template** for the character and a **vehicle template** for the van physics (to check in Unreal 5.9)
 - Decisions to settle before starting
-  - One large map or separate zones (decision D2 of the previous notes: the large map with World Partition is assumed here, to confirm)
+  - One large map or separate zones (asked in [work-blocks.md](brainstorm/work-blocks.md); a large map with World Partition is assumed here, to confirm)
   - Level of realism and asset sources
   - The length of a day
 
