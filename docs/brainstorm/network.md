@@ -35,5 +35,6 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 ## Other uses of communication
 
 - **[Open]** Jo has no vision yet of what else comms are for in gameplay.
-- **[Open]** Missions now come mostly from a **tablet**, and only critical ones are broadcast by radio ([missions.md](missions.md)). With no signal in the mountains: does the tablet still update, and are critical broadcasts missed? This also touches the deadline countdown and reports to the office.
+- **[Decided]** **No network, no missions**: the mission tablet of the van ([missions.md](missions.md)) shows nothing without signal, and there is no connection and no communication at all. **Losing signal means being in danger**: the player must get back into coverage. This reinforces the contrast between the safe, connected desert and the cut-off mountains.
+- **[Open]** Whether critical radio broadcasts are missed without signal, and the effect on deadlines and reports to the office.
 - **[Open]** The van AI could warn about weak signal, or suggest turning back ([van-ai.md](van-ai.md)). Not discussed.

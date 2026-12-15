@@ -28,7 +28,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 
 ## 2. Contradictions and tensions to settle
 
-1. **Missions by radio versus job choice and no signal.** *(Settled in [missions.md](missions.md): tablet for ~90%, critical ones also broadcast by radio; the GDD still has to be edited.)* GDD 7 says main missions *always* arrive by radio at any time; the brainstorm adds bounty-style choice and loss of signal in the mountains. Needs one clear rule (see [network.md](network.md), [missions.md](missions.md)).
+1. **Missions by radio versus job choice and no signal.** *(No signal = no missions, decided; settled in [missions.md](missions.md): tablet for ~90%, critical ones also broadcast by radio; the GDD still has to be edited.)* GDD 7 says main missions *always* arrive by radio at any time; the brainstorm adds bounty-style choice and loss of signal in the mountains. Needs one clear rule (see [network.md](network.md), [missions.md](missions.md)).
 2. **Night visibility.** GDD 6 lists visibility as a night factor; the brainstorm says night is always bright. Night then matters through cold and the need to return to the van, not through darkness. Decide if that is intended ([day-night-and-rest.md](day-night-and-rest.md)).
 3. **Trip length.** GDD 6: a trip must not be an hour nor a minute. With a 1h30 day, a 20-minute trip is a fifth of a day. The numbers must be checked together (day length, trip times, rest every few cycles).
 4. **How many NPCs.** GDD 8: only two or three bots. The base now has an office contact, a busy robot, a van mechanic and a body doctor, plus the van AI. Fine if kept small, but it is above the original number.

@@ -12,7 +12,8 @@ Jo's naming: these are called **missions**. A repair is the main kind of mission
 - This **replaces** the GDD 7 rule "main missions always arrive by radio", except for the critical broadcasts. The GDD itself has **not been edited** yet.
 - **[Lead]** Each job on the tablet shows a **pre-diagnosis with a probability** (for example "dish 7: 50% electronic") that **can be wrong on site**. This links with the choice of parts to load (GDD 7: the work order is incomplete).
 - **[Lead]** **Critical faults have a time limit** (consistent with the urgency scale of GDD 7).
-- **[Open]** Whether the tablet needs signal to refresh ([network.md](network.md)) and what it shows when offline. What the remaining ~10% are (the story? side jobs from the post office? cascades?), what happens to the tablet job when the player has no signal ([network.md](network.md)), and whether a specialist can always find work (the tablet balances repair types).
+- **[Decided]** **No network, no missions**: without signal the tablet shows **no mission** at all, and there is **no connection and no communication** ([network.md](network.md)). Jo: not having network means being in danger, so the player has to get out and **back into coverage**.
+- **[Open]** What the remaining ~10% are (the story? side jobs from the post office? cascades?), what happens to the tablet job when the player has no signal ([network.md](network.md)), and whether a specialist can always find work (the tablet balances repair types).
 
 ## Subcontractor, not employee (money)
 
@@ -45,6 +46,7 @@ Jo's naming: these are called **missions**. A repair is the main kind of mission
 
 ## Tensions to settle (Claude's remarks)
 
-- **Teaching.** GDD 1 and 4 say each repair is a **puzzle, not a minigame**, that teaches electricity, electronics and mechanics, with **logical deduction** (multimeter, tracing a fault). A diagnostic **without failure** and repairs made of **quick-time events** teach little by themselves. Jo says this missing teaching is an **oversight to fix, not a change of the pillar**. How is still **[Open]**: for example the teaching moves into the diagnostic (gauges that really mean something) and into the faults themselves.
+- **Teaching.** GDD 1 and 4 say each repair is a **puzzle, not a minigame**, that teaches electricity, electronics and mechanics, with **logical deduction** (multimeter, tracing a fault). A diagnostic **without failure** and repairs made of **quick-time events** teach little by themselves. Jo says this missing teaching is an **oversight to fix, not a change of the pillar**. How is still **[Open]**.
+- **[Lead]** A way out, proposed to Jo by the coordinator and received with "a very good idea" (to confirm the exact content): the diagnostic stays **failure-free**, but the **gauges and the multimeter give readings to interpret**; the **AI or a reference sheet explains the principle** (for example Ohm's law); **good deduction saves time**, without ever blocking the player.
 - **GDD edits.** The tablet and the radio broadcast of critical missions change GDD 7; the GDD is edited only in a separate PR.
 - **Deduction.** The multimeter and circuit tracing (GDD 4, [architecture/repair.md](../architecture/repair.md) `FCircuitModel`) are not in this flow. Decide whether the circuit model still drives the faults behind the events.
