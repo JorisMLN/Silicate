@@ -8,6 +8,14 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Decided]** Little by little the player realizes it is not that cold: it shows traits of humor and builds a **friendship** with the player (a human mind in an android body).
 - **[Decided]** Its humor stays a way to give hints (GDD 5.5).
 
+## The AI's name
+
+- **[Lead]** At first the AI has only a very basic, mechanical, mathematical designation: the model and series of the AI installed in this van (Jo's example: "series T04 something"). The exact designation is not chosen.
+- **[Lead]** As the friendship grows, the player can ask: "you have no name, but if you had one, what would it be?" This is a kind of **peak of the relationship**.
+- **[Lead]** Once the friendship reaches a high enough level, this dialogue is **triggered**. The AI answers with a **first name**, and from then on the player (and the game) calls it by that name, which improves the relationship further.
+- **[Open]** The first name itself, how the friendship level is measured (hidden counter, story beats, player choices), and at what point in the game the dialogue becomes available.
+- Side note: the player character has no name, only a serial number ([character.md](character.md)), while the AI ends up with a first name.
+
 ## Control over the van
 
 - **[Decided]** The AI is not only a conversation partner: it has **hands on the van**.
