@@ -23,6 +23,10 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 - **[Decided]** A mechanic NPC (robot) (confirmed by Jo) at the office customizes van parts: resistance, speed, off-road ability.
 - **[Open]** Exact role of the turret (automatic only, or also manual), ammunition, link with the van AI.
 
+## Rescue call and signal
+
+The rescue call depends on the communication signal: see [network.md](network.md).
+
 ## Tow hitch and trailer
 
 - **[Lead]** The van could have a **tow hitch** to pull a trailer and bring things back. Jo says the exact purpose is still vague ("I don't know yet how or why").

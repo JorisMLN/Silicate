@@ -27,7 +27,7 @@ Jo's words: "I see something a bit contradictory". The base is **small**, with a
 
 - **[Lead]** **Small complex, not a huge one.** Reasons: everything has to be maintained, a big complex would need many NPCs, and that would break the solitude and the idea of **cherishing every person you meet**.
 - **[Decided]** (GDD 8) No humans on site: only robots, and people who chose this post in the company at galactic scale (the transhuman technicians).
-- **[Lead]** **The mast**: a huge, thin, straight luminous rod, like a very fine scaffold rising with a series of antennas and small lights, visible from afar, a bit like a lighthouse. It gives the base a silhouette on the salt flat and a landmark when returning (useful at night).
+- **[Lead]** **The mast**: a huge, thin, straight luminous rod, like a very fine scaffold rising with a series of antennas and small lights, visible from afar, a bit like a lighthouse. It gives the base a silhouette on the salt flat and a landmark when returning (useful at night). Its role as navigation beacon and as the source of the signal is in [network.md](network.md).
 - **[Lead]** **Garage** for vans, with a **mechanic** who helps repair, maintain and modify the van (see [van.md](van.md)).
 - **[Lead]** **Body-mod room**, with a mechanic, where the player sits to customize their own body, like the ripperdoc in Cyberpunk 2077 (see [character.md](character.md)). Not stated whether this is the same mechanic as the garage one.
 - **[Lead]** **Company office**, like a post office but it is the office of the company that employs the player. **One to three NPCs**:
