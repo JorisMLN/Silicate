@@ -1,0 +1,15 @@
+# Brainstorm notes
+
+Everything said and decided in brainstorms is written here, one note per topic. Nothing here replaces [game-design.md](../game-design.md) until Jo confirms it; confirmed points are then moved there. Started 2026-12-15 (voice call with Jo, transcribed by speech recognition).
+
+The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [lore.md](../lore.md).
+
+| Note | Content |
+| --- | --- |
+| [presentation-and-ambiances.md](presentation-and-ambiances.md) | First-person photoreal, camera, ambiances, music |
+| [places.md](places.md) | Salt desert, mountains and their dangers, office and post office |
+| [van.md](van.md) | Losing the van, survival, armor plates, turret, mechanic |
+| [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
+| [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
+
+Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**.
