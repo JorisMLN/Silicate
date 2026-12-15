@@ -9,6 +9,7 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [presentation-and-ambiances.md](presentation-and-ambiances.md) | First-person photoreal, camera, ambiances, music |
 | [places.md](places.md) | Salt desert, mountains and their dangers, office and post office |
 | [van.md](van.md) | Losing the van, survival, armor plates, turret, mechanic |
+| [character.md](character.md) | The player character: human mind in a robot body, no name, serial number, look |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
 | [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
 
