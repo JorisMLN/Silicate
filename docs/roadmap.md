@@ -2,7 +2,7 @@
 
 The living plan of the project, phase by phase. **It is updated at every step, every decision and every phase change**, in the same PR as the work (see [CLAUDE.md](../CLAUDE.md), "Way of working").
 
-Last update: 2026-12-15.
+Last update: 2026-12-15 (Shader Model 6 done).
 
 ## How to read it
 
@@ -31,7 +31,7 @@ Goal: have a machine, an engine project and tools that let Jo and the agents wor
   - The current SSD is nearly full, and the hard disk is used only for backups
   - Machine for reference: RTX 2070 class graphics card, 32 GB of RAM
 - Connect the official Epic Unreal MCP server to Claude Code, so agents can act in the Unreal editor (being prepared in another thread)
-- Check the Shader Model 6 setting that the editor asked for (needed for virtual shadow maps and the photorealistic look), on Jo's machine
+- ✅ ~~Check the Shader Model 6 setting that the editor asked for (needed for virtual shadow maps and the photorealistic look), on Jo's machine~~ (done, confirmed by Jo)
 
 Exit criterion: the SSD is in place, the Unreal MCP server is connected and working, and the editor opens the project with the right settings.
 
