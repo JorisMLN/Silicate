@@ -49,3 +49,7 @@ Or in the Unreal editor: *Tools > Session Frontend > Automation*, tick `Silicate
 
 - Create the map `Content/Silicate/Maps/L_Prototype`, then set it as the startup map (*Project Settings > Maps & Modes*). The game mode `SilicateGameModeBase` is already set.
 - Save and commit: the `.umap` goes to Git LFS automatically.
+
+## 6. Optional: let Claude Code drive the editor
+
+See [unreal-mcp.md](unreal-mcp.md) (Epic's official Unreal MCP server, experimental).

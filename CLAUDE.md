@@ -87,6 +87,8 @@ If the reviewer says "needs work", send its report back to the developer, then r
 
 The code editor is **VS Code** (see [docs/setup.md](docs/setup.md)). In the Unreal editor, *Tools > Refresh Visual Studio Code Project* does the same as `GenerateProjectFiles.ps1`. In VS Code, the `SilicateEditor Win64 Development Build` task (*Terminal > Run Build Task*) builds, and the `Launch SilicateEditor (Development)` launch configuration starts the editor under the debugger.
 
+**Unreal MCP (experimental, optional):** `.mcp.json` declares Epic's official editor MCP server (`unreal-mcp`, `http://127.0.0.1:8000/mcp`). It works only on Jo's machine, with the editor open and the server started, and Claude Code launched from the repository root. Setup, safety and open checks: [docs/unreal-mcp.md](docs/unreal-mcp.md). Keep per-tool approvals on; MCP calls can modify assets that the `Content/` write rule does not cover.
+
 **Agent in the cloud:** the engine is not installed there, so building is impossible. The agent says so clearly in its PR ("not built") and Jo builds, or the agent works through a session on Jo's machine.
 
 ## Way of working
