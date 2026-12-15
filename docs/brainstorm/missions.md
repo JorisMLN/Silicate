@@ -13,7 +13,7 @@ Jo's naming: these are called **missions**. A repair is the main kind of mission
 - **[Lead]** Each job on the tablet shows a **pre-diagnosis with a probability** (for example "dish 7: 50% electronic") that **can be wrong on site**. This links with the choice of parts to load (GDD 7: the work order is incomplete).
 - **[Lead]** **Critical faults have a time limit** (consistent with the urgency scale of GDD 7).
 - **[Decided]** **No network, no missions**: without signal the tablet shows **no mission** at all, and there is **no connection and no communication** ([network.md](network.md)). Jo: not having network means being in danger, so the player has to get out and **back into coverage**.
-- **[Open]** What the remaining ~10% are (the story? side jobs from the post office? cascades?), what happens to the tablet job when the player has no signal ([network.md](network.md)), and whether a specialist can always find work (the tablet balances repair types).
+- **[Open]** What the remaining ~10% are (the story? side jobs from the post office? cascades?), what happens to the tablet when the player has no signal (decided: no missions, see [network.md](network.md)), and whether a specialist can always find work (the tablet balances repair types).
 
 ## Subcontractor, not employee (money)
 
@@ -41,7 +41,7 @@ Jo's naming: these are called **missions**. A repair is the main kind of mission
 ## Skills
 
 - **[Lead]** Skill progression **per repair type**, like in Cyberpunk 2077. Specializing (for example in electronics) makes the events **faster and more forgiving**.
-- **[Open]** Whether a specialist can always find work, and whether the tablet balances the repair types.
+- **[Open]** Whether a specialist can always find work, and whether the tablet balances the repair types. Levels, specialist status and nominative missions: [reputation.md](reputation.md).
 
 
 ## Tensions to settle (Claude's remarks)
