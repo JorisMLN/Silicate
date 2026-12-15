@@ -2,7 +2,7 @@
 
 The living plan of the project, phase by phase. **It is updated at every step, every decision and every phase change**, in the same PR as the work (see [CLAUDE.md](../CLAUDE.md), "Way of working").
 
-Last update: 2026-12-15 (Shader Model 6 done).
+Last update: 2026-12-15 (phases 0.5 and 1 proposed).
 
 ## How to read it
 
@@ -11,7 +11,7 @@ Last update: 2026-12-15 (Shader Model 6 done).
 - A step not done yet is a plain bullet.
 - When **all the steps of a phase are done**, the phase title gets the same mark: ✅ ~~**Phase title**~~
 - So, at a glance: a struck-through phase is complete, a phase with some struck-through steps is in progress, a phase with none is untouched.
-- Phase 0 is written. **The next phases are still to be discussed with Jo**: nothing below phase 0 is a plan yet.
+- Phase 0 is written. Phases 0.5 and 1 are **proposals to discuss with Jo** (marked as such). Anything after phase 1 is still to be discussed.
 - Sources of ideas: [docs/brainstorm/](brainstorm/README.md), the [design document](game-design.md), the [architecture](architecture/README.md).
 
 ## Phases
@@ -39,8 +39,67 @@ Decisions:
 
 - 2026-12-15: the roadmap lives in `docs/roadmap.md` and is updated at every step, decision and phase change (Jo's request).
 - 2026-12-15: the next phases will be discussed with Jo before being written.
+- 2026-12-15: phase 0.5 (trying the tools) approved by Jo. Phase 1 is real development: **no small proof of concept and no pre-validation** (Jo: a few square kilometres of desert and a barely coded van would prove nothing).
 - 2026-12-15: roadmap format: bold phase titles, bulleted steps, done steps in green check and struck through, same for a finished phase (Jo's request).
 
-**Phase 1 and the following: to be discussed with Jo**
+**Phase 0.5: trying the tools together (approved, content to detail with Jo)**
+
+Goal: check that everything works between Jo, Claude and Unreal, and that Jo knows each tool, before the real development. Nothing here is thrown into the game: it is exercises. Each tool below is explained simply, with what we try to do with it. **The list is a starting proposal, to complete with Jo.**
+
+- Unreal MCP and Epic's plugin for Claude Code
+  - What it is: a bridge that lets Claude send commands to the Unreal editor while it is open, instead of only editing text files. The page of Epic's documentation: [Unreal MCP in Unreal Editor](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor).
+  - To try: connect it, then ask Claude something small in the editor (list the actors of a map, create one) and see what it can and cannot do.
+- Blueprints
+  - What it is: Unreal's **visual scripting**. Instead of writing code, you connect boxes with wires (an event, then an action). In this project the rules are written in C++; a Blueprint is only used to **assemble content and tune values** (for example a van Blueprint that takes the C++ van and adds its meshes and sounds).
+  - To try: create a Blueprint from a C++ class, change one value, place it in a map and play.
+- Building the C++ and running the tests with the scripts
+  - What it is: `Build.ps1` compiles the game code, `Test.ps1` runs the automatic tests with no window.
+  - To try: a tiny change in the code, build, run a test, see it pass and then fail.
+- Free assets from Fab and Megascans
+  - What it is: **Fab** is Epic's store for 3D assets, sounds and materials; **Megascans** is a library of scanned real-world surfaces and objects (rock, sand, ground). The press reported in November 2026 that Megascans is [free again for good](https://cgchannel.com/2026/11/epic-has-made-megascans-free-again-for-good-this-time). To verify: the exact licence terms before using anything in the game.
+  - To try: download one asset, import it, put it in a map, check the licence.
+- Landscape
+  - What it is: Unreal's **terrain tool**: a big ground you can sculpt and paint with materials (salt, sand, rock). It is how the salt desert will be made.
+  - To try: sculpt a small terrain, paint a salt material, walk on it.
+- Git LFS
+  - What it is: a Git add-on that stores big binary files (maps, textures, Blueprints) outside the normal history, so the repository stays light.
+  - To try: add a small binary asset, commit, push, and check that it goes through LFS.
+- Other tools to look at (to confirm with Jo): Enhanced Input (the key bindings system), DataTables (importing the JSON files of `Data/` into the game), Lumen and Nanite (lighting and detailed geometry), World Partition (large maps cut in pieces), Chaos Vehicles (the vehicle physics), the Output Log (reading errors).
+
+Exit criterion: each tool above has been tried once, in front of Jo, and we know what works, what does not, and what is hard.
+
+**Phase 1: real foundations of the game (proposal, to discuss with Jo)**
+
+No proof of concept, no pre-validation: this is real development, and every piece built here stays in the final game, at final structure and scale. **What follows is a proposal for what to start with and in what order. It is not decided.**
+
+- Why this order: each step only needs the previous ones, nothing is thrown away, and the first steps need no art.
+- Step 1: the project's real skeleton (agent work, no editor needed)
+  - The folders by system in `Source/Silicate/`, the game mode and player controller, the core Gameplay Tags
+  - The pipeline that imports the JSON files of `Data/` into DataTables
+  - The **game clock** as a tested model (time, day and night, with the length of a day as a setting)
+- Step 2: the first-person character and interaction
+  - Movement, camera, Enhanced Input
+  - The interaction system: look at an object, a prompt appears only when on it, use it
+  - The first interface pieces that never disappear (the compass strip) and the contextual rule of the [interface note](brainstorm/interface.md)
+- Step 3: the real world, at real scale
+  - The salt desert as a large Landscape, with World Partition (the large map is cut in pieces that load as needed)
+  - The sun and sky driven by the game clock; first lighting with Lumen
+  - The dish line and the base placed as simple blocks, to be replaced later
+- Step 4: the van
+  - Drivable van with Chaos Vehicles, cockpit view and the toggle to third person, getting in and out
+  - Fuel and battery, cargo
+- Step 5: the first end-to-end slice of the real game: leave the base, drive across the desert to a dish and come back, in the real world, at night too
+- Public free assets to look at (to verify licences)
+  - Megascans surfaces and rocks for salt, sand and the foothills (see phase 0.5)
+  - Free content on Fab: search for a **van or small truck**, metal props, ladders, antennas and sound effects (wind, engine)
+  - Epic's own templates: a **first-person template** for the character and a **vehicle template** for the van physics (to check in Unreal 5.9)
+- Decisions to settle before starting
+  - One large map or separate zones (decision D2 of the previous notes: the large map with World Partition is assumed here, to confirm)
+  - Level of realism and asset sources
+  - The length of a day
+
+Exit criterion: to define with Jo.
+
+**Phase 2 and the following: to be discussed with Jo**
 
 - Nothing planned yet.
