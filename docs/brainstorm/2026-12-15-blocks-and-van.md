@@ -2,7 +2,7 @@
 
 Raw record of a voice brainstorm with Jo (transcribed by speech recognition, so wording may be slightly off). Rule: everything said and decided is written down here. Nothing below replaces [game-design.md](../game-design.md) until Jo confirms it; once confirmed, the points move there.
 
-Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point marked *(to confirm)* was reported second-hand from the call and must be checked with Jo before it counts.
+Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point marked *(to confirm)* was reported second-hand from the call and must be checked with Jo before it counts. The van, camera and mechanic points were confirmed by Jo on 2026-12-15.
 
 ## 1. Goal of the session
 
@@ -12,8 +12,8 @@ Split the game into independent blocks (gameplay, story, ambiances, production) 
 
 - **[Decided]** First-person, contemplative, photorealistic. Chosen over third-person to avoid player animation work.
 - **[Decided]** Several ambiances, not only the salt desert. The reference photo ([inspiration-paraboles.png](../references/inspiration-paraboles.png)) shows the salt desert with a line of dishes.
-- **[Lead]** *(to confirm)* The van is the main place of the game.
-- **[Lead]** *(to confirm)* Driving: first-person from the cockpit by default, with a toggle to a third-person view to see the van. Getting out switches instantly to first-person on foot.
+- **[Decided]** The van is the main place of the game (confirmed by Jo).
+- **[Decided]** Driving (confirmed by Jo): first-person from the cockpit by default, with a toggle to a third-person view to see the van. Getting out switches instantly to first-person on foot.
 - **[Open]** Which other ambiances exactly. Candidates: foothills and mountains, inside a dish, van interior, company office and post office, night, salt storm.
 - **[Open]** "Photorealistic everywhere" versus the GDD's "stylized photorealistic": the asset volume differs a lot.
 
@@ -30,6 +30,13 @@ Split the game into independent blocks (gameplay, story, ambiances, production) 
 - **[Lead]** The survival mode must be immersive: the player has to feel the danger, not coast through it.
 - **[Open]** Exact cost of the rescue, what is lost with the van (cargo, upgrades, the onboard AI?), what survival needs (night shelter, resources, body condition).
 
+## 3b. Two zones, two moods
+
+- **[Lead]** *(to confirm)* The salt desert is the early and mid-game safe zone: flat and open, so the player can always flee. The only pressure is the chrono of a repair. Sound: lo-fi music and calm ambient pads.
+- **[Lead]** *(to confirm)* The foothills and mountains are mid and endgame: dangerous, no room to flee, enemies appear suddenly. Reached through later missions.
+- **[Lead]** *(to confirm)* Intended contrast: the desert, a little hostile at first, becomes reassuring once the player knows the mountains.
+- This matches GDD section 9 (home zone about 99% safe, outside the desert about 90% chance of trouble).
+
 ## 4. Dangers in the mountains
 
 - **[Decided]** Foothills and mountains hold potential enemies and dangers: natural ones, or factions.
@@ -42,7 +49,7 @@ Split the game into independent blocks (gameplay, story, ambiances, production) 
 
 - **[Decided]** The van has customizable armor plates.
 - **[Decided]** The van can carry weapons, such as an automatic turret that defends the player long enough to get back to the van. This extends GDD 5.4, where the turret is "possible and recommended, not mandatory".
-- **[Lead]** *(to confirm)* A mechanic NPC (robot) at the office customizes van parts: resistance, speed, off-road ability.
+- **[Decided]** A mechanic NPC (robot) (confirmed by Jo) at the office customizes van parts: resistance, speed, off-road ability.
 - **[Open]** Exact role of the turret (automatic only, or also manual), ammunition, link with the van AI.
 
 ## 6. First breakdown into blocks (Claude's proposal, **[Lead]**)
