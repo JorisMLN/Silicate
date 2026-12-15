@@ -96,5 +96,6 @@ The code editor is **VS Code** (see [docs/setup.md](docs/setup.md)). In the Unre
 - PR description: what changes, how to test it, what remains to do in the editor, [Open] points encountered.
 - Commit messages in English, imperative mood ("Add the circuit model").
 - Update the architecture doc in the same PR as the code that contradicts it.
+- **Keep [docs/roadmap.md](docs/roadmap.md) up to date at every step, decision and phase change**, in the same PR as the work: tick the tasks, move the status (🟢 done, 🟡 in progress, ⚪ to do, 🔴 blocked), and add decisions to the phase's decision log. The roadmap is a living document, not a one-time plan.
 - Language: English everywhere (code, comments, docs, commits, PRs), except the lore bible `docs/lore.md`, which stays in French.
 - Jo is new to Unreal: explain errors and Unreal concepts simply when reporting to Jo.
