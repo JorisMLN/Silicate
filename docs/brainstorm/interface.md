@@ -16,4 +16,6 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Decided]** **Gauges hidden when fine**: health bar full, electric energy (up to about 90%), fuel: **not shown** until needed.
 - **[Decided]** **Combat interface** (if the player has a weapon to defend themselves): shown **only when the weapon is out**, in the hands.
 - **[Lead]** Link with the signal level in the van ([network.md](network.md)) and the van tablet ([missions.md](missions.md)): these belong to the van's own screens (diegetic) rather than to the HUD. Not stated by Jo; to confirm.
+- **[Lead]** A **compass strip at the top of the screen**, with the heading (for example "SE 155") and **labelled points of interest** (for example "NORTH RELAY") with a distance marker. Jo's reference: the FPS Marathon ([refs/marathon-compass.png](refs/marathon-compass.png)). Jo suggests this compass could stay **always visible**, an exception to the "only when felt" principle.
+- **[Lead]** If the player carries **several weapon sets**, they should be **visible** (shown when the weapon is out, see above). Not detailed.
 - **[Open]** Whether the minimap shows terrain and dishes or only marks, what the minimap does without signal ([network.md](network.md)), and the exact thresholds for showing each gauge (Jo's example: about 90% for energy).
