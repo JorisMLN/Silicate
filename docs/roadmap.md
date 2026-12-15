@@ -2,7 +2,7 @@
 
 The living plan of the project, phase by phase. **It is updated at every step, every decision and every phase change**, in the same PR as the work (see [CLAUDE.md](../CLAUDE.md), "Way of working").
 
-Last update: 2026-12-15 (first MCP exercise of phase 0.5 done).
+Last update: 2026-12-15 (first Blueprint exercise of phase 0.5 done).
 
 ## How to read it
 
@@ -41,6 +41,7 @@ Decisions:
 - 2026-12-15: the next phases will be discussed with Jo before being written.
 - 2026-12-15: phase 0.5 (trying the tools) approved by Jo. Phase 1 is real development: **no small proof of concept and no pre-validation** (Jo: a few square kilometres of desert and a barely coded van would prove nothing).
 - 2026-12-15: first exercise of phase 0.5 passed: Claude drives the Unreal editor through MCP (cube spawned, placed on the ground, camera moved), checked by Jo.
+- 2026-12-15: second exercise of phase 0.5 passed: a clickable Blueprint cube (hover, hand cursor, spin on click) works in Play, checked by Jo.
 - 2026-12-15: roadmap format: bold phase titles, bulleted steps, done steps in green check and struck through, same for a finished phase (Jo's request).
 
 **Phase 0.5: trying the tools together (approved, content to detail with Jo)**
@@ -51,9 +52,10 @@ Goal: check that everything works between Jo, Claude and Unreal, and that Jo kno
   - What it is: a bridge that lets Claude send commands to the Unreal editor while it is open, instead of only editing text files. The page of Epic's documentation: [Unreal MCP in Unreal Editor](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor).
   - ✅ ~~To try: connect it, then ask Claude something small in the editor and see what it can and cannot do.~~
   - Result (2026-12-15): Claude spawned a cube through MCP, moved it onto the ground at the centre of the map (0, 0) and moved the editor viewport camera to it. Jo confirmed visually that the cube sits on the ground and that the camera is there. Still to explore: the rest of the toolsets (about 100 were listed).
-- Blueprints
+- ✅ ~~Blueprints~~ (first exercise done and confirmed by Jo)
   - What it is: Unreal's **visual scripting**. Instead of writing code, you connect boxes with wires (an event, then an action). In this project the rules are written in C++; a Blueprint is only used to **assemble content and tune values** (for example a van Blueprint that takes the C++ van and adds its meshes and sounds).
-  - To try: create a Blueprint from a C++ class, change one value, place it in a map and play.
+  - ✅ ~~To try: create a Blueprint, change one value, place it in a map and play.~~
+  - Result (2026-12-15): a test Blueprint, `BP_TestCube`, made a cube that reacts to the mouse. The cursor turns into a hand and the cube grows when hovered; a click spins it about three turns, slowing down until it stops. Jo confirmed in Play that it works. (The cube sits slightly above the ground, as Jo noticed.) Still to try: a Blueprint built from a C++ class, as the project will do for real.
 - Building the C++ and running the tests with the scripts
   - What it is: `Build.ps1` compiles the game code, `Test.ps1` runs the automatic tests with no window.
   - To try: a tiny change in the code, build, run a test, see it pass and then fail.
