@@ -22,6 +22,22 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Decided]** They have a **worker serial number** (matricule). It is used when they are addressed in communications: by the office, by other technicians, by the radio.
 - **[Open]** Format of the serial number, and whether the player can see or edit it. Whether anyone ever uses a nickname.
 
+## Death
+
+- **[Lead]** The character can **die for good**. The chip holding their consciousness is in their head. If the body is damaged too much, or runs out of the energy it needs, they fall and that is the end.
+- **[Lead]** Immortality means **no ageing**, not invulnerability. They can take the same lethal damage as a normal human.
+- **[Open]** What "dying for good" means in play: game over, reload the last save, or something else. Careful: the van is **not** a game over (see [van.md](van.md)), so the contrast must be intended: losing the tool is survivable, losing the body is not. To settle with Jo before any implementation.
+- **[Open]** How damage is shown and measured (energy, body integrity, per limb?). Links with the open lore question on body maintenance (lore bible 8.3).
+
+## Body customization
+
+- **[Lead]** The body can be customized, like the van, since the character is a robot. Examples given by Jo:
+  - **Legs**: faster, or more agile on salt.
+  - **Arms and hands**: for instance, at first unscrewing a panel is slow; later a finger can be swapped for a screwdriver head to unscrew very fast. This ties the body to the repair gameplay.
+  - **Head and shoulders**: and so on.
+  - **Resistances**: to gunfire, gas, UV, "I don't know".
+- **[Open]** Where it is done (the mechanic at the office, or the van), cost, which slots exist, whether upgrades are tradeoffs (as for the van), and how body parts show in first person (hands, see Look of the body).
+
 ## Memory
 
 See [memory-and-identity.md](memory-and-identity.md).
