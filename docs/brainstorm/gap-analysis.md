@@ -1,6 +1,6 @@
 # Gap analysis: brainstorm versus GDD and lore
 
-> Update 2026-12-15, later: repair flow and job board were then discussed, see [repairs.md](repairs.md). That partly fills gap 1 and gap 2 below, and proposes a way out of contradiction 1 (job board instead of radio), but opens a new tension about teaching (see the end of repairs.md).
+> Update 2026-12-15, later: repair flow and job board were then discussed, see [missions.md](missions.md). That partly fills gap 1 and gap 2 below, and proposes a way out of contradiction 1 (job board instead of radio), but opens a new tension about teaching (see the end of missions.md).
 
 Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) and [lore.md](../lore.md), compare with all the brainstorm notes ([index](README.md)), and list what was never discussed and what contradicts. This is Claude's analysis, not a decision. Nothing in the GDD or the lore has been edited.
 
@@ -8,7 +8,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 
 **Core of the game**
 1. **Repair puzzles** (GDD 4, pillar 1): puzzle format, difficulty progression, fault catalog, and the teaching plan (which notions in which order). Only the first-person manipulation was touched. This is the biggest gap: it is the heart of the game and the first block to prototype ([work-blocks.md](work-blocks.md)).
-2. **Urgency scale, deadlines, cascades, several emergencies at once** (GDD 7 and question 10): not revisited. The brainstorm only touched job choice ([missions-and-money.md](missions-and-money.md)).
+2. **Urgency scale, deadlines, cascades, several emergencies at once** (GDD 7 and question 10): not revisited. The brainstorm only touched job choice ([missions.md](missions.md)).
 3. **Reputation and income** (GDD 7, lore 6): only "everything costs money" was said, not how reputation works.
 4. **Progression** (GDD question 5): does the map expand, what unlocks and when. The desert "shrinking as the van improves" is the only hint.
 5. **Minimal prototype scope** (GDD question 6, [roadmap.md](../roadmap.md)): the roadmap has not been updated with the first-person choice.
@@ -28,7 +28,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 
 ## 2. Contradictions and tensions to settle
 
-1. **Missions by radio versus job choice and no signal.** GDD 7 says main missions *always* arrive by radio at any time; the brainstorm adds bounty-style choice and loss of signal in the mountains. Needs one clear rule (see [network.md](network.md), [missions-and-money.md](missions-and-money.md)).
+1. **Missions by radio versus job choice and no signal.** *(Settled in [missions.md](missions.md): board for ~90%, critical ones also broadcast by radio; the GDD still has to be edited.)* GDD 7 says main missions *always* arrive by radio at any time; the brainstorm adds bounty-style choice and loss of signal in the mountains. Needs one clear rule (see [network.md](network.md), [missions.md](missions.md)).
 2. **Night visibility.** GDD 6 lists visibility as a night factor; the brainstorm says night is always bright. Night then matters through cold and the need to return to the van, not through darkness. Decide if that is intended ([day-night-and-rest.md](day-night-and-rest.md)).
 3. **Trip length.** GDD 6: a trip must not be an hour nor a minute. With a 1h30 day, a 20-minute trip is a fifth of a day. The numbers must be checked together (day length, trip times, rest every few cycles).
 4. **How many NPCs.** GDD 8: only two or three bots. The base now has an office contact, a busy robot, a van mechanic and a body doctor, plus the van AI. Fine if kept small, but it is above the original number.

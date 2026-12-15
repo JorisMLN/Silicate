@@ -25,7 +25,7 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 
 ## Cost of losing the van
 
-- **[Decided]** The player owns their van (subcontractor, see [missions-and-money.md](missions-and-money.md)). If it is destroyed, they must **buy a van again**.
+- **[Decided]** The player owns their van (subcontractor, see [missions.md](missions.md)). If it is destroyed, they must **buy a van again**.
 - **[Decided]** A tow truck rescue is paid on return, on top of everything else (details in [network.md](network.md)).
 - **[Open]** Price of a new van, whether upgrades and cargo are lost, and what the player starts again with.
 
