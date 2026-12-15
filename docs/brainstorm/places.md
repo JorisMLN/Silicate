@@ -12,6 +12,14 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 (Confirmed by Jo on the call, as relayed on 2026-12-15.)
 
 
+## Feel of the desert and the mountains (second-hand summary, **[Lead]**)
+
+Source: summary of an unverified transcript, to confirm with Jo.
+
+- **Desert**: it feels **huge** with the slow starting van and **shrinks as the van improves**. Long empty straights with small **landmarks** (lines of dishes, "dish 7 broken"). Varied points of interest. White ground with beige, humid patches, company installations, and some **ruins and wrecks**.
+- **Mountains**: rock, and a sparse forest like **European foothills**, not a jungle. Careful driving on **tracks**, risky **off-road**. **Alive** (fauna, flora) yet hostile: ravines, **falling trees**, an **archaic civilisation** with **totems and stone piles**. **Mini bunkers** as mission targets.
+- Day and night: see [day-night-and-rest.md](day-night-and-rest.md).
+
 ## Dangers in the mountains
 
 - **[Decided]** Foothills and mountains hold potential enemies and dangers: natural ones, or factions.

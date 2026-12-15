@@ -33,6 +33,14 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 
 The rescue call depends on the communication signal: see [network.md](network.md).
 
+## Loadouts and parts library (second-hand summary, **[Lead]**)
+
+Source: summary of an unverified transcript, to confirm with Jo.
+
+- Parts are **bought once** and go into a **library**. They are **swapped at the garage only**, for a **small fitting fee** (about 90% of the cost is the purchase).
+- The player can choose a **general compromise** setup, or **reconfigure per trip**: armor, turret, supplies, and for example a **heavier weapon for the mountains**.
+- **[Open]** Number of slots, fitting fee tuning, and whether the cargo (consumables) is part of the loadout.
+
 ## Tow hitch and trailer
 
 - **[Lead]** The van could have a **tow hitch** to pull a trailer and bring things back. Jo says the exact purpose is still vague ("I don't know yet how or why").
