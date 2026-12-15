@@ -13,7 +13,15 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 - **[Lead]** At first the AI has only a very basic, mechanical, mathematical designation: the model and series of the AI installed in this van (Jo's example: "series T04 something"). The exact designation is not chosen.
 - **[Lead]** As the friendship grows, the player can ask: "you have no name, but if you had one, what would it be?" This is a kind of **peak of the relationship**.
 - **[Lead]** Once the friendship reaches a high enough level, this dialogue is **triggered**. The AI answers with a **first name**, and from then on the player (and the game) calls it by that name, which improves the relationship further.
-- **[Open]** The first name itself, how the friendship level is measured (hidden counter, story beats, player choices), and at what point in the game the dialogue becomes available.
+- **[Open]** The first name itself, and at what point in the game the dialogue becomes available.
+
+### How the friendship level is measured
+
+- **[Decided]** Three factors together (Jo: "all three"):
+  1. **Time spent together.** The more time, the better the bond, whatever the choices. Jo's reference: Johnny Silverhand in V's head in Cyberpunk 2077, where even opposite choices end up creating a mutual affection just from having lived together.
+  2. **Dialogue choices** with the AI.
+  3. **How the player treats the van.** The AI lives in the van, so the van is somewhat its body: taking care of it and not damaging it needlessly counts as a relationship factor.
+- **[Open]** How the van treatment is measured and verified (Jo does not know yet), for example wear, collisions, reckless driving, neglected maintenance. Weights between the three factors, and whether the level is shown or hidden. Suggestion: store it as a hidden score and keep the weights in `Data/`, so they can be tuned without code.
 - Side note: the player character has no name, only a serial number ([character.md](character.md)), while the AI ends up with a first name.
 
 ## Control over the van
