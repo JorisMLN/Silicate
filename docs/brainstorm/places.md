@@ -21,8 +21,17 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 - Point of attention already in the GDD: rare, memorable dangers, not constant fights.
 
 
-## Company office and post office
+## The base: company office, garage, body-mod room, landing pad
 
-- **[Decided]** (GDD 5.3) Parts are ordered at the office, with a lead time. Run by a robot.
-- **[Decided]** A mechanic robot at the office customizes the van (see [van.md](van.md)).
-- **[Open]** Look and size of the office; whether the mechanic is in the same building.
+Jo's words: "I see something a bit contradictory". The base is **small**, with a **very tall mast**. Source: voice brainstorm of 2026-12-15 (speech-recognition transcript).
+
+- **[Lead]** **Small complex, not a huge one.** Reasons: everything has to be maintained, a big complex would need many NPCs, and that would break the solitude and the idea of **cherishing every person you meet**.
+- **[Decided]** (GDD 8) No humans on site: only robots, and people who chose this post in the company at galactic scale (the transhuman technicians).
+- **[Lead]** **The mast**: a huge, thin, straight luminous rod, like a very fine scaffold rising with a series of antennas and small lights, visible from afar, a bit like a lighthouse. It gives the base a silhouette on the salt flat and a landmark when returning (useful at night).
+- **[Lead]** **Garage** for vans, with a **mechanic** who helps repair, maintain and modify the van (see [van.md](van.md)).
+- **[Lead]** **Body-mod room**, with a mechanic, where the player sits to customize their own body, like the ripperdoc in Cyberpunk 2077 (see [character.md](character.md)). Not stated whether this is the same mechanic as the garage one.
+- **[Lead]** **Company office**, like a post office but it is the office of the company that employs the player. **One to three NPCs**:
+  - one who is simply busy: paperwork, carrying boxes, basic activity;
+  - one **main contact**, a robot you can really talk to, who has a conversation relationship with you, takes your **report** on repairs and what happens out there, and **follows you at the start**: guides you by radio early on, like an onboarding ("wait, be careful...").
+- **[Lead]** **Landing pad**: from time to time a ship or capsule lands, is unloaded and leaves in smoke, wind and volatile salt. Nothing is produced on site, so the base is supplied from outside and has the feel of being **"on a drip"**: isolated, kept alive from afar. Matches the lead time for parts in GDD 5.3.
+- **[Open]** One or two mechanics, which NPC is which, whether the main contact is also the post office robot of the GDD, personalities of the robots, interior layout, and whether the pad delivers the parts the player orders.
