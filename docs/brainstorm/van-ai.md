@@ -1,0 +1,31 @@
+# The van AI
+
+Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source: voice brainstorm of 2026-12-15 (speech-recognition transcript, wording may be slightly off). Back to the [index](README.md). Existing design: [game-design.md](../game-design.md) section 5.5 and [van.md](van.md). Jo first hesitated to treat the AI separately and chose to keep it inside the van topic.
+
+## Personality and relationship
+
+- **[Decided]** (confirms GDD 5.5) The AI assists the player. At first its tone is very cold and technical, because it does not know the player yet.
+- **[Decided]** Little by little the player realizes it is not that cold: it shows traits of humor and builds a **friendship** with the player (a human mind in an android body).
+- **[Decided]** Its humor stays a way to give hints (GDD 5.5).
+
+## Control over the van
+
+- **[Decided]** The AI is not only a conversation partner: it has **hands on the van**.
+- **[Decided]** It can adjust the van at given moments. Examples from Jo: less power to the shields, more energy to the engine to climb a slope.
+- **[Open]** Which adjustments exist, whether the player can override them, and how they appear (the AI announces, or the player asks).
+
+## Autopilot and role swap
+
+- **[Lead]** The AI can **take the wheel** so the player can do something else inside the van, in first person. The roles swap: the AI drives, the player works.
+- **[Lead]** Example: a repair on antenna 324 is known to need a new transformer, and a transformer has to be assembled inside the van. The player tells the AI "go to antenna 329" (a ping on the map), the van goes on autopilot, and the player works in the back. The player can take control again at any time, for instance if the assembly is finished before arrival.
+- **[Lead]** Another use: autopilot on the way back to the office, so the player can tidy the stock or tinker during the trip.
+- Consequences to keep in mind: the van interior needs real FPS gameplay (workbench, storage, assembly), and travel time becomes useful time. The trip duration constraint in the GDD (section 6) still applies.
+- **[Open]** Whether autopilot has risks (it picks a poorer route than the player would, it can get stuck, it stops for danger), and whether it is free from the start or unlocked later.
+- **[Open]** The limit set in the GDD stays: the AI must not solve the repair puzzles for the player.
+
+## Downed state and the van as a lifeline
+
+- **[Lead]** Inspired by Guild Wars 2: between "standing" and "dead" there is a **downed state**. Here: if the player is badly damaged, they do not crawl but move hunched and limping, very slowly.
+- **[Lead]** If the player manages to get into the van, the AI goes on autopilot to the **office**, and the player **cannot die while inside** the van until they arrive and are repaired.
+- This does not contradict the rule that real death is a game over ([character.md](character.md)): it is a rescue chance, earned by reaching the van.
+- **[Open]** Whether the downed state has a time limit outside the van (as in Guild Wars 2), what the repair at the office costs, and what happens when the van is destroyed or too far (see [van.md](van.md)).

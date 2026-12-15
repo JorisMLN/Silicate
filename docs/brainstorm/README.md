@@ -11,6 +11,7 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [van.md](van.md) | Losing the van, survival, armor plates, turret, mechanic |
 | [character.md](character.md) | The player character: human mind in a robot body, no name, serial number, look |
 | [memory-and-identity.md](memory-and-identity.md) | Uncertain memories, fear of forgetting, Provence, the blue lavender |
+| [van-ai.md](van-ai.md) | Van AI: personality, control over the van, autopilot role swap, downed state |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
 | [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
 

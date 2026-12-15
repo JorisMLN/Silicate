@@ -22,3 +22,7 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. A point
 - **[Decided]** The van can carry weapons, such as an automatic turret that defends the player long enough to get back to the van. This extends GDD 5.4, where the turret is "possible and recommended, not mandatory".
 - **[Decided]** A mechanic NPC (robot) (confirmed by Jo) at the office customizes van parts: resistance, speed, off-road ability.
 - **[Open]** Exact role of the turret (automatic only, or also manual), ammunition, link with the van AI.
+
+## Onboard AI
+
+See [van-ai.md](van-ai.md).
