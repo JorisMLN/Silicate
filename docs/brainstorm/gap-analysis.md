@@ -18,7 +18,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 5. **Minimal prototype scope** (GDD question 6, [roadmap.md](../roadmap.md)): the roadmap has not been updated with the first-person choice.
 6. **Weather** (GDD 6): *(storms now covered in [storms.md](storms.md): cyclic night event.)* Still not discussed: other weather (dust, fog, rain), and effects on driving outside storms.
 7. **Trip feel** (GDD 6, **[Open]**): whether driving really changes the time or is a timer. Related to the huge-but-shrinking desert.
-8. **Radio voice** (GDD 8, **[Open]**) and **personalities of the bots** (office contact, mechanic, body doctor): only a few traits so far.
+8. **Radio voice** (GDD 8, **[Open]**; scope of the radio now in [radio.md](radio.md)) and **personalities of the bots** (office contact, mechanic, body doctor): only a few traits so far.
 9. **Overall tone** (lore 8.2, **[Ouvert]**): melancholic or melancholic-plus-humor. The AI humor and the lavender lean to the second, but it was never said.
 10. **Supply details** (GDD 5.3): lead times, ordering, delivery by the landing pad were touched ([places.md](places.md)) but not the rules.
 11. **Save system** beyond "reload any save": manual saves only, or checkpoints? This matters because death is a game over.

@@ -29,6 +29,8 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 
 - **[Decided]** During a **storm**, the network goes down completely ([storms.md](storms.md)).
 
+- The radio itself is described in [radio.md](radio.md).
+
 ## Mountain hazards (added in this discussion)
 
 - **[Lead]** Besides enemies: the van can **fall into a ravine** (driving matters more), and there are **rockfalls**, on top of fauna, flora and the archaic species ([places.md](places.md)).

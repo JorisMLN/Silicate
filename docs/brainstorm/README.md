@@ -18,6 +18,7 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [progression.md](progression.md) | No closed zones, no levels, gear as progression, warnings instead of bans |
 | [reputation.md](reputation.md) | Skill 0-100 per domain, specialist at 70, senior engineer, reputation unlocks |
 | [storms.md](storms.md) | Cyclic night storm, the warning the day before, consequences by terrain, the morning after |
+| [radio.md](radio.md) | What the radio covers: dialogues, critical alerts, ambience, talking to the AI |
 | [network.md](network.md) | Signal bars, mast beacon, coverage by zone, calling for help |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
 | [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
