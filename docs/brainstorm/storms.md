@@ -16,11 +16,12 @@ Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**. Source:
 
 ## Consequences outside
 
-- **[Decided]** In the **middle of the plain** during the storm: **game over**. The van is blown away, or tips over and rolls until it hits an obstacle, "with all the consequences". It must be a real, rather terrible consequence.
-- **[Decided]** The **terrain matters**: in the mountains, on the **lee side** (Jo's example: wind from north to south, player on the south flank), the player is **shaken but less affected**. In a **valley** or in the **salt desert**, it is **catastrophic**: **not an automatic game over, but disastrous** for the van and for the player. Example: the van picks up a lot of speed and **smashes into a dish**, with the consequences afterwards.
+- **[Decided]** A storm **never causes an automatic game over**. It causes **consequences**; being **outside a shelter or away from the base** has **grave, catastrophic consequences**. (Jo corrected an earlier slip: "game over" in the first answer was a bad expression.)
+- **[Decided]** **Game over only if the player dies**: for example, **outside the van** the player is **blown away** and most likely dies when landing. That is the ordinary death rule ([character.md](character.md)).
+- **[Decided]** **Van in the open** (flat desert, or the **small plains between mountains**): it is **blown away**, or **tips over and rolls** until it hits an obstacle, with **catastrophic consequences**, but **not an automatic game over**. Example: the van gathers a lot of speed and **smashes into a dish**, with consequences afterwards, for the van and for the player.
+- **[Decided]** The **terrain matters**: in the mountains, on the **lee side** (Jo's example: wind from north to south, player on the south flank), the player is **shaken but less affected**. In a **valley** or in the **salt desert**, it is **catastrophic**.
 - **[Lead]** **Rare safe spots**: the player may have **scouted places** that let them **stay out** during the storm. This must be **rare**, never routine.
-- **[Open]** **Contradiction to settle**: Jo says the middle of the plain is a game over, and also that the salt desert is catastrophic but not an automatic game over. Probably: "in the open, far from any cover" is game over; "in the desert near a structure" is disastrous. To confirm with Jo.
-- **[Open]** How wind direction is shown (forecast, AI), what "disastrous" costs (van damage, body damage, cargo, time), and whether the van can be anchored or parked behind a dish or in a base garage.
+- **[Open]** How wind direction is shown (forecast, AI), what "catastrophic" costs exactly (van damage or loss, body damage, cargo, time), and whether the van can be anchored or parked behind a dish or in a base garage.
 
 ## The morning after (second-hand summary, **[Lead]**)
 
