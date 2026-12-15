@@ -21,7 +21,7 @@ Done on 2026-12-15 at Jo's request: reread [game-design.md](../game-design.md) a
 8. **Radio voice** (GDD 8, **[Open]**; scope of the radio now in [radio.md](radio.md)) and **personalities of the bots** (office contact, mechanic, body doctor): only a few traits so far.
 9. **Overall tone** (lore 8.2, **[Ouvert]**): melancholic or melancholic-plus-humor. The AI humor and the lavender lean to the second, but it was never said.
 10. **Supply details** (GDD 5.3): lead times, ordering, delivery by the landing pad were touched ([places.md](places.md)) but not the rules.
-11. **Save system** beyond "reload any save": manual saves only, or checkpoints? This matters because death is a game over.
+11. **Save system**: *(now in [save.md](save.md).)* Still open: limits on manual saves, saving mid-repair, quit behaviour.
 12. **World structure**: one large map or separate zones (asked in [work-blocks.md](work-blocks.md)), not answered.
 13. **Interface**: diegetic or HUD, what the player sees of fuel, battery, signal, time.
 14. **Audio**: only lo-fi and ambient pads for the desert; nothing for the mountains, the van or the radio.
