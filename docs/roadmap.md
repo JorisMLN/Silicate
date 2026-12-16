@@ -83,8 +83,11 @@ No proof of concept, no pre-validation: this is real development, and every piec
   - The pipeline that imports the JSON files of `Data/` into DataTables
   - The **game clock** as a tested model (time, day and night, with the length of a day as a setting)
 - Step 2: the first-person character and interaction
-  - Movement, camera, Enhanced Input
+  - ✅ ~~Movement, camera, Enhanced Input~~ (C++ `ASilicateCharacter`, see [player.md](architecture/player.md))
   - The interaction system: look at an object, a prompt appears only when on it, use it
+    - ✅ ~~The C++ side: interface, look-at detection, use button~~
+    - The on-screen prompt
+    - ✅ ~~Getting in and out of a vehicle with the interaction button~~ (C++ `AVehicleEntryPoint`, to try in the editor)
   - The first interface pieces that never disappear (the compass strip) and the contextual rule of the [interface note](brainstorm/interface.md)
 - Step 3: the real world, at real scale
   - The salt desert as a large Landscape, with World Partition (the large map is cut in pieces that load as needed)
