@@ -2,7 +2,7 @@
 
 The living plan of the project, phase by phase. **It is updated at every step, every decision and every phase change**, in the same PR as the work (see [CLAUDE.md](../CLAUDE.md), "Way of working").
 
-Last update: 2026-12-15 (first Blueprint exercise of phase 0.5 done).
+Last update: 2026-12-15 (Landscape exercise of phase 0.5 done).
 
 ## How to read it
 
@@ -42,6 +42,8 @@ Decisions:
 - 2026-12-15: phase 0.5 (trying the tools) approved by Jo. Phase 1 is real development: **no small proof of concept and no pre-validation** (Jo: a few square kilometres of desert and a barely coded van would prove nothing).
 - 2026-12-15: first exercise of phase 0.5 passed: Claude drives the Unreal editor through MCP (cube spawned, placed on the ground, camera moved), checked by Jo.
 - 2026-12-15: second exercise of phase 0.5 passed: a clickable Blueprint cube (hover, hand cursor, spin on click) works in Play, checked by Jo.
+- 2026-12-15: third exercise of phase 0.5 passed: build, tests and Live Coding work. Phase 0.5 is tests only: nothing is kept in the repository (Jo).
+- 2026-12-15: fourth exercise of phase 0.5 passed: a hill sculpted in a Landscape through MCP, seen by Jo (nothing saved).
 - 2026-12-15: roadmap format: bold phase titles, bulleted steps, done steps in green check and struck through, same for a finished phase (Jo's request).
 
 **Phase 0.5: trying the tools together (approved, content to detail with Jo)**
@@ -56,15 +58,19 @@ Goal: check that everything works between Jo, Claude and Unreal, and that Jo kno
   - What it is: Unreal's **visual scripting**. Instead of writing code, you connect boxes with wires (an event, then an action). In this project the rules are written in C++; a Blueprint is only used to **assemble content and tune values** (for example a van Blueprint that takes the C++ van and adds its meshes and sounds).
   - ✅ ~~To try: create a Blueprint, change one value, place it in a map and play.~~
   - Result (2026-12-15): a test Blueprint, `BP_TestCube`, made a cube that reacts to the mouse. The cursor turns into a hand and the cube grows when hovered; a click spins it about three turns, slowing down until it stops. Jo confirmed in Play that it works. (The cube sits slightly above the ground, as Jo noticed.) Still to try: a Blueprint built from a C++ class, as the project will do for real.
-- Building the C++ and running the tests with the scripts
+- ✅ ~~Building the C++ and running the tests with the scripts~~ (done, confirmed by Jo)
   - What it is: `Build.ps1` compiles the game code, `Test.ps1` runs the automatic tests with no window.
-  - To try: a tiny change in the code, build, run a test, see it pass and then fail.
+  - ✅ ~~To try: a tiny change in the code, build, run a test, see it pass and then fail.~~
+  - Result (2026-12-15): the install check (`Doctor`), the build (22 seconds) and the tests (1 of 1) all passed. With the editor open, **Live Coding** (recompiling the code without closing the editor) applied a test log line in 1.6 seconds.
+  - Per Jo, **nothing from this test is kept**: the test changes were thrown away and left nothing in the repository.
 - Free assets from Fab and Megascans
   - What it is: **Fab** is Epic's store for 3D assets, sounds and materials; **Megascans** is a library of scanned real-world surfaces and objects (rock, sand, ground). The press reported in November 2026 that Megascans is [free again for good](https://cgchannel.com/2026/11/epic-has-made-megascans-free-again-for-good-this-time). To verify: the exact licence terms before using anything in the game.
   - To try: download one asset, import it, put it in a map, check the licence.
-- Landscape
+- ✅ ~~Landscape~~ (first exercise done and seen by Jo)
   - What it is: Unreal's **terrain tool**: a big ground you can sculpt and paint with materials (salt, sand, rock). It is how the salt desert will be made.
-  - To try: sculpt a small terrain, paint a salt material, walk on it.
+  - ✅ ~~To try: sculpt a small terrain.~~
+  - Result (2026-12-15): through MCP, Claude sculpted a hill about 4 m high, 20 m from the test cube, and Jo saw it in the editor. Nothing was saved. Still to try: painting a salt material and walking on it.
+  - Note for later: to build terrain from a real topographic map, the best way is to import a **grayscale heightmap** (a picture where lighter means higher).
   - Dev tool added on the way (2026-12-16): a minimap window bound to the real landscape and showing the pickup's position (key `M`), see [world.md](architecture/world.md#dev-map-development-tool). Built; to check in the editor.
 - Git LFS
   - What it is: a Git add-on that stores big binary files (maps, textures, Blueprints) outside the normal history, so the repository stays light.
