@@ -61,9 +61,3 @@ Thumbs.db
 /Content/Test01_HLOD0_Instancing.uasset
 /Content/__ExternalActors__/Test01/
 /Content/__ExternalObjects__/Test01/
-
-# Terrain test map: its local changes stay out of commits.
-# Files already tracked by Git are not affected by these rules.
-/Content/_Sandbox/L_TerrainTest.umap
-/Content/__ExternalActors__/_Sandbox/L_TerrainTest/
-/Content/__ExternalObjects__/_Sandbox/L_TerrainTest/
