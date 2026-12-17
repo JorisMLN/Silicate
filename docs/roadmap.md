@@ -99,7 +99,7 @@ No proof of concept, no pre-validation: this is real development, and every piec
   - The salt desert as a large Landscape, with World Partition (the large map is cut in pieces that load as needed)
     - ✅ ~~Test version in `L_TerrainTest`: a 20 km island (`Data/Terrain/Silicate_Ile_Douce_4065_16bit.png`), salt south of the mountains, rounded hills and shore, powder-salt ground material, placeholder office, spawn point and test pickup capped at 50 km/h on flat ground~~ (2026-12-17, confirmed by Jo)
     - Worked salt around buildings (tracks, heaps): a first procedural try was rejected, to be redone with real textures and models
-    - Heat haze on the horizon: being tried
+    - ✅ ~~Heat haze on the horizon: whitening with distance and a fine shimmer (`/Game/Environment/Horizon`)~~ (2026-12-17, confirmed by Jo)
   - The sun and sky driven by the game clock; first lighting with Lumen
   - The dish line and the base placed as simple blocks, to be replaced later
 - Step 4: the van
