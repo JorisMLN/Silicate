@@ -26,5 +26,6 @@ The "two pitch files" Jo mentioned are [game-design.md](../game-design.md) and [
 | [network.md](network.md) | Signal bars, mast beacon, coverage by zone, calling for help |
 | [npcs-and-story.md](npcs-and-story.md) | Robots, radio, background story |
 | [work-blocks.md](work-blocks.md) | Split of the game into independent blocks, open questions |
+| [weather.md](weather.md) | Dynamic weather, network-based forecast timeline, relays on high points |
 
 Legend as in the design document: **[Decided]**, **[Lead]**, **[Open]**.
