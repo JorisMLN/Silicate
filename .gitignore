@@ -51,3 +51,19 @@ Thumbs.db
 
 # Claude Code: personal settings
 .claude/settings.local.json
+
+# Third-party asset packs: not redistributed in this repository, reinstall from Fab
+/Content/ARTEMUS_DesertCliffs/
+/Content/VehicleVarietyPack/
+
+# Test01: local scratch map, not versioned
+/Content/Test01.umap
+/Content/Test01_HLOD0_Instancing.uasset
+/Content/__ExternalActors__/Test01/
+/Content/__ExternalObjects__/Test01/
+
+# Terrain test map: its local changes stay out of commits.
+# Files already tracked by Git are not affected by these rules.
+/Content/_Sandbox/L_TerrainTest.umap
+/Content/__ExternalActors__/_Sandbox/L_TerrainTest/
+/Content/__ExternalObjects__/_Sandbox/L_TerrainTest/

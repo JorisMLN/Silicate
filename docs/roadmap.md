@@ -71,6 +71,7 @@ Goal: check that everything works between Jo, Claude and Unreal, and that Jo kno
   - ✅ ~~To try: sculpt a small terrain.~~
   - Result (2026-12-15): through MCP, Claude sculpted a hill about 4 m high, 20 m from the test cube, and Jo saw it in the editor. Nothing was saved. Still to try: painting a salt material and walking on it.
   - Note for later: to build terrain from a real topographic map, the best way is to import a **grayscale heightmap** (a picture where lighter means higher).
+  - Dev tool added on the way (2026-12-16): a minimap window bound to the real landscape and showing the pickup's position (key `M`), see [world.md](architecture/world.md#dev-map-development-tool). Built; to check in the editor.
 - Git LFS
   - What it is: a Git add-on that stores big binary files (maps, textures, Blueprints) outside the normal history, so the repository stays light.
   - To try: add a small binary asset, commit, push, and check that it goes through LFS.
