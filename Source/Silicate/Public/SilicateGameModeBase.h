@@ -6,7 +6,7 @@
 
 /**
  * Default game mode of Silicate.
- * Intentionally empty: the systems (van, missions, travel, puzzles) live in
+ * Spawns the on-foot character by default. The systems (van, missions, travel, puzzles) live in
  * their own subsystems and components, not here. See docs/architecture/.
  */
 UCLASS()

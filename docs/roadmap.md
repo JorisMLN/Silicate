@@ -65,6 +65,7 @@ Goal: check that everything works between Jo, Claude and Unreal, and that Jo kno
 - Landscape
   - What it is: Unreal's **terrain tool**: a big ground you can sculpt and paint with materials (salt, sand, rock). It is how the salt desert will be made.
   - To try: sculpt a small terrain, paint a salt material, walk on it.
+  - Dev tool added on the way (2026-12-16): a minimap window bound to the real landscape and showing the pickup's position (key `M`), see [world.md](architecture/world.md#dev-map-development-tool). Built; to check in the editor.
 - Git LFS
   - What it is: a Git add-on that stores big binary files (maps, textures, Blueprints) outside the normal history, so the repository stays light.
   - To try: add a small binary asset, commit, push, and check that it goes through LFS.

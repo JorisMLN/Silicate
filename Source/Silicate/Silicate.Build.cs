@@ -18,6 +18,12 @@ public class Silicate : ModuleRules
 
 		// Add modules here as they become needed
 		// (e.g. "ChaosVehicles" when the van is implemented, "UMG" for the UI).
-		PrivateDependencyModuleNames.AddRange(new string[] { });
+		// Slate/SlateCore: dev map window. Landscape: bounds of the terrain for the dev map.
+		PrivateDependencyModuleNames.AddRange(new string[]
+		{
+			"Slate",
+			"SlateCore",
+			"Landscape"
+		});
 	}
 }
