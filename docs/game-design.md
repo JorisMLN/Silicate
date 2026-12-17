@@ -101,6 +101,20 @@ A trip is a management decision, not just transport.
 - A trip must not take an hour, but not a minute either (immersion and charm would disappear).
 - **[Open]** How does the player feel that a trip is tight: does driving really change the time (soft sand, night, battery), or is it a simple timer?
 
+### Dynamic weather and the forecast ([Lead], idea from Jo, not settled)
+
+- **[Lead]** A fairly dynamic weather system, especially in the mountains but also in the desert.
+  - Desert: mostly wind, maybe a little rain.
+  - Mountains: wind and rain.
+- **[Lead]** A weather bulletin shown as a timeline, per zone. It tells the player what is coming in the zone they are in ("in 10 minutes, 8 minutes, 7 minutes...", this or that episode), and it scrolls forward as time passes.
+- **[Lead]** The bulletin depends on the network. With network, the bulletin is available and can alert the player. Without network, it does not exist (it is no longer displayed), and the player can no longer foresee what is coming. Example: in the mountains, the network drops, the bulletin disappears.
+- **[Lead]** Relay mechanic: the player tries to "reach" some high points to place a relay there, to improve the network in the mountains.
+- **[Open]** Weather types, intensity and effects on driving, repairs and the van (see Factors above).
+- **[Open]** Forecast horizon and how the timeline is displayed and alerts are raised.
+- **[Open]** Network model: how coverage is computed per zone and terrain, and how the signal drops.
+- **[Open]** Relay mechanic: how high points are reached, whether relays cost resources, and whether they can be damaged by weather.
+- Link with section 7: the network also matters for radio missions (to check when this is designed).
+
 ## 7. Missions, radio and urgency (the anti-FedEx core)
 
 Main risk: FedEx quests (go to A, pick up a parcel, bring it to B, return to A...) are repetitive. Avoid "I spend my life driving to start a minigame and come back".
