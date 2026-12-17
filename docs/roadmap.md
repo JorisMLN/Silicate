@@ -2,7 +2,7 @@
 
 The living plan of the project, phase by phase. **It is updated at every step, every decision and every phase change**, in the same PR as the work (see [CLAUDE.md](../CLAUDE.md), "Way of working").
 
-Last update: 2026-12-15 (Landscape exercise of phase 0.5 done).
+Last update: 2026-12-17 (salt ground recipe written).
 
 ## How to read it
 
@@ -70,6 +70,7 @@ Goal: check that everything works between Jo, Claude and Unreal, and that Jo kno
   - What it is: Unreal's **terrain tool**: a big ground you can sculpt and paint with materials (salt, sand, rock). It is how the salt desert will be made.
   - ✅ ~~To try: sculpt a small terrain.~~
   - Result (2026-12-15): through MCP, Claude sculpted a hill about 4 m high, 20 m from the test cube, and Jo saw it in the editor. Nothing was saved. Still to try: painting a salt material and walking on it.
+  - Salt look (2026-12-17): the first material looked flat and polygonal. Direction decided by Jo: flat, white, fine-grained, almost pristine desert, a faint blue cast, matte; elaborate salt (tracks, heaps, wind marks) only near buildings and dishes, later. Base texture chosen: Ground052 (ambientCG, CC0). Recipe in [salt-ground.md](art/salt-ground.md). To do in the editor: import the textures and build `M_SaltGround`.
   - Note for later: to build terrain from a real topographic map, the best way is to import a **grayscale heightmap** (a picture where lighter means higher).
   - Dev tool added on the way (2026-12-16): a minimap window bound to the real landscape and showing the pickup's position (key `M`), see [world.md](architecture/world.md#dev-map-development-tool). Built; to check in the editor.
 - Git LFS
